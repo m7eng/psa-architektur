@@ -5,3 +5,5 @@ git push
 
 Update from Git:
 git pull
+
+git push --set-upstream https://gitlab.com/Soulan/psa-architektur.git main:maim

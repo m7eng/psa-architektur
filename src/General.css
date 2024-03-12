@@ -1,0 +1,6 @@
+.center-content {
+    margin: 0 auto; /* Centers the card if it has a defined width */
+    display: flex; /* Optional: For internal flexbox alignment */
+    justify-content: center; /* Optional: For internal flexbox alignment */
+    align-items: center; /* Optional: For internal flexbox alignment */
+}

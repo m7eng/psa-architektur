@@ -1,0 +1,16 @@
+.small-font{
+    font-size: 10px;
+}
+
+.footer-font-one {
+    font-family: "Oswald", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 200;
+    font-style: normal;
+    font-variation-settings: "wdth" 100;
+}
+
+
+.footer-background {
+    background-color: rgb(20, 20, 20);
+}
