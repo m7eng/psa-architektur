@@ -1,6 +1,58 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Jacquarda+Bastarda+9&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Outfit:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Jacquarda+Bastarda+9&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Outfit:wght@100..900&display=swap');
+
+/* https://fonts.google.com/?preview.text=PSA%20Architektur&vfonly=true */
+
+.my-font-one {
+  font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+}
+
+.my-font-two {
+  font-family: "Cinzel", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 20px;
+}
+
+.my-small-font{
+    font-size: medium;
+}
+
 .center-content {
     margin: 0 auto; /* Centers the card if it has a defined width */
     display: flex; /* Optional: For internal flexbox alignment */
     justify-content: center; /* Optional: For internal flexbox alignment */
     align-items: center; /* Optional: For internal flexbox alignment */
 }
+
+.text-justify {
+    text-align: justify;
+    text-justify: inter-word;
+}
+
+.saturation-hover{
+    filter: saturate(0.3);
+}
+.saturation-hover:hover{
+    filter: saturate(1.0);
+
+}
+.my-dropshadow{
+    background-color: white;
+box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.5);
+}
+.my-boxshadow{
+    box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.5);
+ }
+ 
+ .my-border{
+    border: solid 1px;
+    border-color: gray
+    
+ }

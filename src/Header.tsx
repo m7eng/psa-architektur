@@ -28,17 +28,17 @@ function Header() {
                             <Nav.Link href="/start" className="text-light message-font-one"> Home</Nav.Link>
                             <Nav.Link href="/ueber-uns" className="text-light message-font-one" >Über uns</Nav.Link>
                             <Nav.Link href="/kontakt" className="text-light message-font-one" >Kontakt</Nav.Link>
-                            <NavDropdown title="Architektur" id="text-light">
-                            <NavDropdown.Item href="" ></NavDropdown.Item>
-                            <NavDropdown.Item href="" >Projekt Entwicklung</NavDropdown.Item>
-                            <NavDropdown.Item href="" >Sanierung</NavDropdown.Item>
-                            <NavDropdown.Item href="" >Architektur</NavDropdown.Item>
-                        </NavDropdown>
+                            <NavDropdown title="Bauweisen" id="text-light" className="text-light message-font-one">
+                                <NavDropdown.Item href="" ></NavDropdown.Item>
+                                <NavDropdown.Item href="/modulares-bauen" >Modulares Bauen</NavDropdown.Item>
+                                <NavDropdown.Item href="" >Elementiertes Bauen</NavDropdown.Item>
+                                <NavDropdown.Item href="" >Sanierung</NavDropdown.Item>
+                            </NavDropdown>
                         </Nav>
                     </Navbar.Collapse>
                 </Container>
             </Navbar>
-            
+
 
 
         </>

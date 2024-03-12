@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Col, Row } from "react-bootstrap";
+import { Card, Col, ListGroup, Row } from "react-bootstrap";
 import "./Contact.css"
 
 import Header from "./Header";
@@ -20,21 +20,46 @@ function Contact() {
     };
     return (
         <>
-                  <Row className="mt-5 mb-5">
+            <Row className="mt-5 mb-5">
                 <Header />
             </Row>
 
             <Row className="home-font">
                 <Col className="aboutcard  mb-2" >
-                    <Aboutcard name="Kontakt" avatar={imgTelephone} />
+                    <Card style={{ maxWidth: "30rem" }} className="">
+                        <Card.Img variant="top" src={imgTelephone} />
+                        <Card.Body>
+                            <Card.Title className="my-font-one">Kontakt</Card.Title>
+                            <Card.Text>
+                                <span>Öffnungszeiten</span>
+                                <p>
+                                    <span>Mo-Fr: 08:00 Uhr bis 16:30 Uhr</span>
+                                </p>
+                            </Card.Text>
+                        </Card.Body>
+                        <ListGroup className="list-group-flush">
+                            <ListGroup.Item>
+                                <Row>
+                                    <Col md={3} style={{ fontWeight: "600" }}>Telefon</Col>
+                                    <Col md={0}>+49 123 478621 </Col>
+                                </Row>
+                            </ListGroup.Item>
+                            <ListGroup.Item>
+                                <Row>
+                                    <Col md={3} style={{ fontWeight: "600" }}>E-Mail</Col>
+                                    <Col md={0}>Architektur@BueroPSA.org</Col>
+                                </Row>
+                            </ListGroup.Item>
+                            <ListGroup.Item>
+                                <Col md={10} style={{ fontWeight: "600" }}>Anschrift</Col>
+                                <Col md={10}>Architekturbüro PSA</Col>
+                                <Col md={10}>Lindenstraße 14 </Col>
+                                <Col md={10}>96163 Gundelsheim </Col>
+                            </ListGroup.Item>
+                        </ListGroup>
+                    </Card>
                 </Col>
-    
             </Row>
-
-            <Row className="center-content">
-                <Blackcontent title = "" image={imgTelephone} text="" />
-            </Row>
-
             <Row style={{ minHeight: "50vh" }}></Row>
 
             <Row className="mt-5">

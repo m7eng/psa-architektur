@@ -33,10 +33,10 @@ function Datenschutz() {
           <Header />
         </Row>
 
-        <Row className="m-5 home-font text-justify">
-          <Col></Col>
-          <Col>
-            <span className="impressum-font-one impressum-big-font">
+        <Row className="mx-5 home-font text-justify">
+          <Col className="impressum-big-font" style={{ fontWeight: "600" }}>Datenschutzerklärung</Col>
+          <Col className="text-justify ">
+            <span className="impressum-font-one impressum-big-font ">
               Maßgebliche Rechtsgrundlagen
             </span>
             <p>
@@ -444,38 +444,46 @@ function Datenschutz() {
               erforderlich ist, sind bis zur endgültigen Klärung des jeweiligen
               Vorfalls von der Löschung ausgenommen.
             </p>
+
             <span className="impressum-font-one">
               Kontakt- und Anfragenverwaltung
             </span>
-            Bei der Kontaktaufnahme mit uns (z. B. per Post, Kontaktformular,
-            E-Mail, Telefon oder via soziale Medien) sowie im Rahmen bestehender
-            Nutzer- und Geschäftsbeziehungen werden die Angaben der anfragenden
-            Personen verarbeitet soweit dies zur Beantwortung der
-            Kontaktanfragen und etwaiger angefragter Maßnahmen erforderlich ist.
-            Verarbeitete Datenarten: Kontaktdaten (z. B. E-Mail,
-            Telefonnummern); Inhaltsdaten (z. B. Eingaben in Onlineformularen);
-            Nutzungsdaten (z. B. besuchte Webseiten, Interesse an Inhalten,
-            Zugriffszeiten); Meta-, Kommunikations- und Verfahrensdaten (z. .B.
-            IP-Adressen, Zeitangaben, Identifikationsnummern,
-            Einwilligungsstatus). Betroffene Personen: Kommunikationspartner.
-            Zwecke der Verarbeitung: Kontaktanfragen und Kommunikation;
-            Verwaltung und Beantwortung von Anfragen; Feedback (z. B. Sammeln
-            von Feedback via Online-Formular). Bereitstellung unseres
-            Onlineangebotes und Nutzerfreundlichkeit. Rechtsgrundlagen:
-            Berechtigte Interessen (Art. 6 Abs. 1 S. 1 lit. f) DSGVO).
-            Vertragserfüllung und vorvertragliche Anfragen (Art. 6 Abs. 1 S. 1
-            lit. b) DSGVO).
             <p>
+              Bei der Kontaktaufnahme mit uns (z. B. per Post, Kontaktformular,
+              E-Mail, Telefon oder via soziale Medien) sowie im Rahmen bestehender
+              Nutzer- und Geschäftsbeziehungen werden die Angaben der anfragenden
+              Personen verarbeitet soweit dies zur Beantwortung der
+              Kontaktanfragen und etwaiger angefragter Maßnahmen erforderlich ist.
+              Verarbeitete Datenarten: Kontaktdaten (z. B. E-Mail,
+              Telefonnummern); Inhaltsdaten (z. B. Eingaben in Onlineformularen);
+              Nutzungsdaten (z. B. besuchte Webseiten, Interesse an Inhalten,
+              Zugriffszeiten); Meta-, Kommunikations- und Verfahrensdaten (z. .B.
+              IP-Adressen, Zeitangaben, Identifikationsnummern,
+              Einwilligungsstatus). Betroffene Personen: Kommunikationspartner.
+              Zwecke der Verarbeitung: Kontaktanfragen und Kommunikation;
+              Verwaltung und Beantwortung von Anfragen; Feedback (z. B. Sammeln
+              von Feedback via Online-Formular). Bereitstellung unseres
+              Onlineangebotes und Nutzerfreundlichkeit. Rechtsgrundlagen:
+              Berechtigte Interessen (Art. 6 Abs. 1 S. 1 lit. f) DSGVO).
+              Vertragserfüllung und vorvertragliche Anfragen (Art. 6 Abs. 1 S. 1
+              lit. b) DSGVO).
+            </p>
+            
+            <span className="impressum-font-one">
               Weitere Hinweise zu Verarbeitungsprozessen, Verfahren und
               Diensten:
-            </p>
+              </span>
+            <p>
             Kontaktformular: Wenn Nutzer über unser Kontaktformular, E-Mail oder
             andere Kommunikationswege mit uns in Kontakt treten, verarbeiten wir
             die uns in diesem Zusammenhang mitgeteilten Daten zur Bearbeitung
             des mitgeteilten Anliegens; Rechtsgrundlagen: Vertragserfüllung und
             vorvertragliche Anfragen (Art. 6 Abs. 1 S. 1 lit. b) DSGVO),
             Berechtigte Interessen (Art. 6 Abs. 1 S. 1 lit. f) DSGVO).
+            </p>
+            <span className="impressum-font-one">
             <p>Plugins und eingebettete Funktionen sowie Inhalte</p>
+            </span>
             <p>
               Wir binden in unser Onlineangebot Funktions- und Inhaltselemente
               ein, die von den Servern ihrer jeweiligen Anbieter (nachfolgend
