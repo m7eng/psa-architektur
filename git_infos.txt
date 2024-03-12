@@ -1,0 +1,7 @@
+Update to Git:
+
+git commit -m "Nachricht"
+git push
+
+Update from Git:
+git pull

@@ -1,0 +1,137 @@
+@import url('https://fonts.googleapis.com/css2?family=Jacquarda+Bastarda+9&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Outfit:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Jacquarda+Bastarda+9&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Outfit:wght@100..900&display=swap');
+
+/* https://fonts.google.com/?preview.text=PSA%20Architektur&vfonly=true */
+
+.font-shadow {
+    font-size: 25px;
+    color: rgb(202, 202, 202);
+    text-shadow: 2px 2px 6px rgb(0, 0, 0);
+}
+
+.navbar-toggler:focus {
+    /*Below line will remove the border from the icon
+    I have used bootstrap icon here */
+    /* This will only remove the shadow effect */
+    /* Border is still there */
+    /* if you don't want any border then set the property equals to zero */
+    border: 0 !important;
+    box-shadow: none !important;
+
+    /* This will remove the rounded corner(radious-border)
+    and give square border */
+    /* border-radius: 0 !important; */
+}
+
+.navbar-icon {
+    content: url("./assets/menuico.png");
+    filter: opacity(0.75);
+}
+
+.navbar-toggler {
+    /* This will completely remove border from the icon */
+    /* If you need border for the icon then comment this code */
+    border: 0 !important;
+
+    /* if you want to check the border please uncomment below code */
+    /* border-color: yellow !important; */
+}
+
+.message-font-one {
+    font-family: "Oswald", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings: "wdth" 100;
+}
+
+.message-font-two {
+    font-family: "Cinzel", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 20px;
+}
+
+.header-background {
+    background-color: rgba(0, 0, 0, 0.856);
+    backdrop-filter: blur(6px);
+    border-bottom: 1px solid;
+    border-color: rgb(240, 197, 133);
+
+}
+
+.hover:hover {
+    color: wheat
+}
+
+.fill {
+    min-height: 100%;
+    height: 100%;
+}
+
+.line-top {
+    width: 100%;
+    /* Adjust the width as needed */
+    height: 1px;
+    /* Adjust the thickness of the line */
+    background-color: rgba(255, 255, 255, 0.075);
+    /* Color of the line */
+    position: relative;
+    overflow: hidden;
+    /* Ensures the line animation is contained within the div boundaries */
+}
+
+.line-bottom {
+    width: 100%;
+    /* Adjust the width as needed */
+    height: 1px;
+    /* Adjust the thickness of the line */
+    background-color: rgba(255, 255, 255, 0.075);
+    /* Color of the line */
+    position: relative;
+    overflow: hidden;
+    /* Ensures the line animation is contained within the div boundaries */
+}
+
+.line-top::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    /* Start from the left */
+    width: 100%;
+    /* Full width of the parent */
+    height: 100%;
+    /* Full height of the parent */
+    background-color: rgb(240, 197, 133);
+    /* Color of the moving line */
+    animation: slideRight 5s infinite;
+    /* Adjust time as needed */
+}
+
+.line-bottom::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    /* Start from the left */
+    width: 100%;
+    /* Full width of the parent */
+    height: 100%;
+    /* Full height of the parent */
+    background-color: rgb(240, 197, 133);
+    /* Color of the moving line */
+    animation: slideRight 6s infinite;
+    /* Adjust time as needed */
+}
+
+@keyframes slideRight {
+    from {
+        left: -100%;
+    }
+
+    to {
+        left: 100%;
+    }
+}

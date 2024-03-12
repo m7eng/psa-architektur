@@ -1,0 +1,25 @@
+
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    color: whitesmoke;
+  }
+  
+  .container-fluid {
+    padding-right: 0;
+    padding-left: 0;
+    margin-right: auto;
+    margin-left: auto;
+  }
+
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+a:hover {
+    color: wheat
+}

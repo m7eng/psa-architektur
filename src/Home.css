@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Jacquarda+Bastarda+9&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Outfit:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Jacquarda+Bastarda+9&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Outfit:wght@100..900&display=swap');
+
+/* https://fonts.google.com/?preview.text=PSA%20Architektur&vfonly=true */
+
+.message-font-one {
+    font-family: "Oswald", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings: "wdth" 100;
+}
+
+.message-font-two {
+    font-family: "Cinzel", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 20px;
+}
+
+.font-shadow {
+    font-size: 25px;
+    color: rgb(202, 202, 202);
+    text-shadow: 2px 2px 6px rgb(0, 0, 0);
+}
+
+.car-row {
+    min-height: 250px;
+}
+
+.home-font {
+    color: black;
+}
+
+.text-justify {
+    text-align: justify;
+    text-justify: inter-word;
+}
+
+.carousel-div {
+    height: 500px;
+}
+
+.carousel-img {
+    min-width: 100%;
+    height: auto;
+    filter: saturate(0.75);
+}
+
+.warum {
+    width: 100px;
+
+
+}
+
+.carousel-img {
+
+    max-width: 500px;
+    height: auto;
+    filter: saturate(0.75);
+}
+
+.carousel-text-bg {
+    background-color: rgba(0, 0, 0, 0.425);
+    backdrop-filter: blur(6px);
+    border-bottom: 1px solid;
+    border-color: rgb(255, 255, 255);
+}
+
+.home-text-bg {
+    font-family: "Cinzel", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+
+    padding: 10px;
+    background-color: rgb(0, 0, 0);
+    color: rgb(236, 236, 236);
+    box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.5);
+}
+
+.home-bg {
+    background-color: white;
+}
+
+.home-bg-dark {
+    background-color: rgb(43, 43, 43);
+}
+
+@media only screen and (max-width: 768px) {}
