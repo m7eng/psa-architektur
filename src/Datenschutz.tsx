@@ -33,9 +33,9 @@ function Datenschutz() {
           <Header />
         </Row>
 
-        <Row className="mx-5 home-font text-justify">
-          <Col className="impressum-big-font" style={{ fontWeight: "600" }}>Datenschutzerklärung</Col>
-          <Col className="text-justify ">
+        <Row className="center-content  home-font text-justify" style={{maxWidth:"900px"}}>
+          <Row className="impressum-big-font" style={{ fontWeight: "600" }}>Datenschutzerklärung</Row>
+          <Row>
             <span className="impressum-font-one impressum-big-font ">
               Maßgebliche Rechtsgrundlagen
             </span>
@@ -555,7 +555,7 @@ function Datenschutz() {
               der User-Agent die Schriftart anpassen, die für den jeweiligen
               Browsertyp generiert wird. Der User-Agent wird in erster Linie zum
               Debugging protokolliert und verwendet, um aggregierte
-              Nutzungsstatistiken zu generieren, mit denen die Beliebtheit von
+              Nutzungsstatistiken zu generieren, mit denen di<Col></Col>e Beliebtheit von
               Schriftfamilien gemessen wird. Diese zusammengefassten
               Nutzungsstatistiken werden auf der Seite „Analysen" von Google
               Fonts veröffentlicht. Schließlich wird die Verweis-URL
@@ -573,8 +573,8 @@ function Datenschutz() {
               Data Privacy Framework (DPF). Weitere Informationen:
               https://developers.google.com/fonts/faq/privacy?hl=de.
             </p>
-          </Col>
-          <Col></Col>
+          </Row>
+          
         </Row>
 
         <Row className="mt-5">

@@ -1,13 +1,9 @@
 import { useState } from 'react';
-import { Button, Card, Carousel, Col, Container, Nav, NavDropdown, Navbar, Row } from "react-bootstrap";
+import { Col, Container, Row } from "react-bootstrap";
 import "./Impressum.css"
-import psalogo from "./assets/logo.png"
+
 import Header from "./Header";
-import imgArch1 from "./assets/1.png"
-import imgArch2 from "./assets/2.png"
-import imgArch3 from "./assets/3.png"
-import imgArch4 from "./assets/4.png"
-import Image from 'react-bootstrap/Image';
+
 import Footer from './Footer';
 
 function Impressum() {
@@ -41,7 +37,7 @@ function Impressum() {
                     <span>E-Mail: Architektur@BueroPSA.org</span>
                     <p></p>
 
-                    <Col className='text-justify'>
+                    <Row className='text-justify'>
                         <span className='impressum-font-one impressum-big-font'>Haftungsausschluss</span>
                         <p></p>
                         <span className='impressum-font-one'>Haftung für Inhalte</span>
@@ -62,7 +58,7 @@ function Impressum() {
                             Wir weisen darauf hin, dass die Datenübertragung im Internet (z.B. bei der Kommunikation per E-Mail) Sicherheitslücken aufweisen kann. Ein lückenloser Schutz der Daten vor dem Zugriff durch Dritte ist nicht möglich.
                             Der Nutzung von im Rahmen der Impressumspflicht veröffentlichten Kontaktdaten durch Dritte zur Übersendung von nicht ausdrücklich angeforderter Werbung und Informationsmaterialien wird hiermit ausdrücklich widersprochen. Die Betreiber der Seiten behalten sich ausdrücklich rechtliche Schritte im Falle der unverlangten Zusendung von Werbeinformationen, etwa durch Spam-Mails, vor.
                         </p>
-                    </Col>
+                    </Row>
                     <Col></Col>
                 </Row>
 

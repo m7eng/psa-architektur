@@ -26,14 +26,11 @@ function Header() {
                     <Navbar.Collapse id="basic-navbar-nav">
                         <Nav className="me-auto">
                             <Nav.Link href="/start" className="text-light message-font-one"> Home</Nav.Link>
-                            <Nav.Link href="/ueber-uns" className="text-light message-font-one" >Über uns</Nav.Link>
+                            <Nav.Link href="/ueber-uns" className="text-light message-font-one" >Über mich</Nav.Link>
+                            <Nav.Link href="/baukonzepte" className="text-light message-font-one" >Baukonzepte</Nav.Link>
+                            <Nav.Link href="/gallerie" className="text-light message-font-one" >Gallerie</Nav.Link>
                             <Nav.Link href="/kontakt" className="text-light message-font-one" >Kontakt</Nav.Link>
-                            <NavDropdown title="Bauweisen" id="text-light" className="text-light message-font-one">
-                                <NavDropdown.Item href="" ></NavDropdown.Item>
-                                <NavDropdown.Item href="/modulares-bauen" >Modulares Bauen</NavDropdown.Item>
-                                <NavDropdown.Item href="" >Elementiertes Bauen</NavDropdown.Item>
-                                <NavDropdown.Item href="" >Sanierung</NavDropdown.Item>
-                            </NavDropdown>
+
                         </Nav>
                     </Navbar.Collapse>
                 </Container>

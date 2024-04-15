@@ -1,0 +1,17 @@
+.imageboard-imagwidth{
+    min-width: 300px;
+    height: auto;
+    object-fit: cover;
+
+}
+    
+ @media (min-width: 576px) { 
+    .imageboard-imagwidth{
+    min-width: 200px;
+    height: auto;
+    object-fit: cover;
+    }
+  }
+  
+
+

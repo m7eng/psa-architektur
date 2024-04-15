@@ -3,7 +3,15 @@
 
 /* https://fonts.google.com/?preview.text=PSA%20Architektur&vfonly=true */
 
-
+@font-face {
+    font-family: 'heebolight'; /* Use a name to reference the font */
+    src: url('./assets/heebolight.ttf') format('opentype'); /* Adjust the path as necessary */
+  }
+  @font-face {
+    font-family: 'ProductSansRegular'; /* Use a name to reference the font */
+    src: url('./assets/Product Sans Regular.ttf') format('opentype'); /* Adjust the path as necessary */
+  }
+  
 .font-shadow {
     font-size: 25px;
     color: rgb(202, 202, 202);
@@ -15,7 +23,9 @@
 }
 
 .home-font {
+    font-family: heebolight;
     color: black;
+    font-size: 18px;
 }
 
 
@@ -24,23 +34,16 @@
 }
 
 .carousel-img {
-    min-width: 100%;
-    height: auto;
-    filter: saturate(0.75);
+    min-width: 100%; /* Stellt die Breite des Containers sicher */
+    height: 250px; /* Feste Höhe */
+    object-fit: cover; /* Sorgt dafür, dass das Bild den Container bedeckt, ohne skaliert zu werden */
+    filter: saturate(0.25);
 }
 
 .warum {
     width: 100px;
-
-
 }
 
-.carousel-img {
-
-    max-width: 500px;
-    height: auto;
-    filter: saturate(0.75);
-}
 
 .carousel-text-bg {
     background-color: rgba(0, 0, 0, 0.425);
@@ -50,7 +53,7 @@
 }
 
 .home-text-bg {
-    font-family: "Cinzel", serif;
+    
     font-optical-sizing: auto;
     font-weight: 400;
     font-style: normal;

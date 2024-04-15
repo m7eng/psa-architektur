@@ -41,13 +41,13 @@ function Contact() {
                             <ListGroup.Item>
                                 <Row>
                                     <Col md={3} style={{ fontWeight: "600" }}>Telefon</Col>
-                                    <Col md={0}>+49 123 478621 </Col>
+                                    <Col md={0}>+49 (0) 151 277 596 40</Col>
                                 </Row>
                             </ListGroup.Item>
                             <ListGroup.Item>
                                 <Row>
                                     <Col md={3} style={{ fontWeight: "600" }}>E-Mail</Col>
-                                    <Col md={0}>Architektur@BueroPSA.org</Col>
+                                    <Col md={0}><a className="a-whitebg" href="mailto:Architektur@BueroPSA.org?subject=Anfrage von Webseite">Architektur@BueroPSA.org</a></Col>
                                 </Row>
                             </ListGroup.Item>
                             <ListGroup.Item>

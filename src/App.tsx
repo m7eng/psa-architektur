@@ -7,11 +7,9 @@ import About from './About'
 import Contact from './Contact'
 import Impressum from './Impressum'
 import Datenschutz from './Datenschutz'
-import Architektur from './Elementiertesbauen'
-import Sanierung from './Sanierung'
-import Projektentwicklung from './Modularesbauen'
-import Elementiertesbauen from './Elementiertesbauen'
-import Modularesbauen from './Modularesbauen'
+import Gallerie from './Gallerie'
+import Baukonzepte from './Baukonzepte'
+
 function App() {
   return (
     <>
@@ -23,9 +21,9 @@ function App() {
           <Route path="/kontakt" element={<Contact />} />
           <Route path="/impressum" element={<Impressum />} />
           <Route path="/datenschutz" element={<Datenschutz />} />
-          <Route path="/modulares-bauen" element={<Modularesbauen />} />
-          <Route path="/sanierung" element={<Sanierung />} />
-          <Route path="/elementiertes-bauen" element={<Elementiertesbauen />} />
+          <Route path="/baukonzepte" element={<Baukonzepte />} />
+          <Route path="/gallerie" element={<Gallerie />} />
+
         </Routes>
       </Container>
     </>

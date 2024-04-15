@@ -1,0 +1,31 @@
+.imagethumbnail-thumbnail{
+    min-width: 300px;
+    height: 300px;
+    object-fit: cover;
+}
+.imagethumbnail-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.9);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 10;
+}
+
+.imagethumbnail-full-size {
+  max-width: 90%; /* Adjusts the size of the image to the screen */
+  max-height: 90%;
+  object-fit: contain; /* Keeps aspect ratio */
+  z-index: 10;
+}
+
+.imagethumbnail-bg{
+  background-color: white;
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
+  border: 1px solid #0000002d; /* This creates a black border 2 pixels thick */
+
+}

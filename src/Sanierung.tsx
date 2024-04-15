@@ -20,11 +20,11 @@ function Sanierung() {
             </Row>
 
 
-            <Row className="center-content">
+            <Row className="center-content" style={{color:"black"}}>
                IM AUFBAU
             </Row>
 
-            <Row style={{ minHeight: "50vh" }}></Row>
+            <Row style={{ minHeight: "100vh" }}></Row>
 
             <Row className="mt-5">
                 <Footer />

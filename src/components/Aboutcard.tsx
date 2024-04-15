@@ -1,6 +1,6 @@
 import { useState } from "react";
-import {  Card,  ListGroup}
- from "react-bootstrap";
+import { Card, ListGroup }
+  from "react-bootstrap";
 import "./Aboutcard.css";
 
 function Aboutcard(props: any) {
@@ -15,15 +15,11 @@ function Aboutcard(props: any) {
         <Card.Img variant="top" src={props.avatar} />
         <Card.Body>
           <Card.Title className="my-font-one">{props.name}</Card.Title>
-          <Card.Text>
-            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Modi blanditiis totam velit quae quia odit dolore debitis iusto. Veritatis tempore dolor magni. Eveniet maiores quod aliquam corrupti magni ratione praesentium!
+          <Card.Text className="text-justify">
+            {props.cv1}
           </Card.Text>
+
         </Card.Body>
-        <ListGroup className="list-group-flush">
-          <ListGroup.Item>Cras justo odio</ListGroup.Item>
-          <ListGroup.Item>Dapibus ac facilisis in</ListGroup.Item>
-          <ListGroup.Item>Vestibulum at eros</ListGroup.Item>
-        </ListGroup>
       </Card>
     </>
   );
