@@ -90,8 +90,9 @@ font-variation-settings: "wdth" 100;
     padding-top:10px;
     border: 1px solid;
     border-color: rgba(0, 0, 0, 0.39);
-    background-color: rgba(20, 20, 20, 0.027);
-    box-shadow: 5px 5px 2px rgba(0, 0, 0, 0.25);
+    background-color: rgba(0, 0, 0, 0);
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.25);
+    border-radius: 6px;
 }
 
 .button-margin{
