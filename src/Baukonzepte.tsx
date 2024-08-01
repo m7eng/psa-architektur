@@ -9,6 +9,7 @@ import Imageboard from "./components/Imageboard";
 import { useState } from "react";
 import Whitecontent from "./components/Whitecontent";
 import Blackcontent from "./components/Blackcontent";
+
 import image1 from "./assets/psacontent/wohnen9we.png"
 import image2 from "./assets/psacontent/pflegebsp.png"
 import image3 from "./assets/psacontent/appartmentbsp.png"
@@ -22,7 +23,7 @@ import image10 from "./assets/psacontent/modelpflegeam11.png"
 
 import image11 from "./assets/psacontent/bsparpartmenthaus.png"
 import image12 from "./assets/psacontent/bspgeschoss.png"
-import image13 from "./assets/psacontent/infografik.png"
+import image13 from "./assets/psacontent/modular/orthogon_allgemein/1_infografik.png"
 import image14 from "./assets/psacontent/orthjogonmodell.png"
 import image15 from "./assets/psacontent/orthogonplanungsraster.png"
 import image16 from "./assets/psacontent/orthogonmodul.png"
@@ -98,7 +99,7 @@ function Wohnkonzepte() {
             />
 
             <Whitecontent title="ORTHOGON"
-                text1="Die Nutzung des patentrechtlich geschützten Holzmodul-Baukastensystems basierend auf dem Grundmodul „Orthogon“, als Basis für die serielle Holzmodulplanung, wird von Architekt Holger Gurcke (Patentinhaber) der NOVIVU Ltd., basierend auf vertraglicher Vereinbarung, zur Verfügung gestellt."
+                text1="Die Nutzung des patentrechtlich geschützten Holzmodul-Baukastensystems basierend auf dem Grundmodul „Orthogon“, als Basis für die serielle Holzmodulplanung, wird von Architekt Holger Gurcke (Patentinhaber) der NOVIVU, basierend auf vertraglicher Vereinbarung, zur Verfügung gestellt."
                 text2="Im Patentantrag ist das System „Orthogon“ mit folgenden geschützten Eigenschaften und Verwendungsmöglichkeiten beschrieben:"
                 image={image13}
             />

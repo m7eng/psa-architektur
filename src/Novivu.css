@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Jacquarda+Bastarda+9&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Outfit:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Jacquarda+Bastarda+9&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Outfit:wght@100..900&display=swap');
+
+/* https://fonts.google.com/?preview.text=PSA%20Architektur&vfonly=true */
+
+@font-face {
+    font-family: 'heebolight'; /* Use a name to reference the font */
+    src: url('./assets/heebolight.ttf') format('opentype'); /* Adjust the path as necessary */
+  }
+  @font-face {
+    font-family: 'ProductSansRegular'; /* Use a name to reference the font */
+    src: url('./assets/Product Sans Regular.ttf') format('opentype'); /* Adjust the path as necessary */
+  }
+  
+.font-shadow {
+    font-size: 25px;
+    color: rgb(202, 202, 202);
+    text-shadow: 2px 2px 6px rgb(0, 0, 0);
+}
+
+.car-row {
+    min-height: 250px;
+}
+
+.home-font {
+    font-family: heebolight;
+    color: black;
+    font-size: 18px;
+}
+
+
+.carousel-div {
+    height: 500px;
+}
+
+.carousel-img {
+    min-width: 100%; /* Stellt die Breite des Containers sicher */
+    height: 250px; /* Feste Höhe */
+    object-fit: cover; /* Sorgt dafür, dass das Bild den Container bedeckt, ohne skaliert zu werden */
+    filter: saturate(0.25);
+}
+
+.warum {
+    width: 100px;
+}
+
+
+.carousel-text-bg {
+    background-color: rgba(0, 0, 0, 0.425);
+    backdrop-filter: blur(6px);
+    border-bottom: 1px solid;
+    border-color: rgb(255, 255, 255);
+}
+
+.home-text-bg {
+    
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+
+    padding: 10px;
+    background-color: rgb(20, 20, 20);
+    color: rgb(236, 236, 236);
+    box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.5);
+}
+
+.home-bg {
+    background-color: white;
+}
+
+.home-bg-dark {
+    background-color: rgb(43, 43, 43);
+}
+
+.home-maxime-image{
+    max-width: 800px;
+    height: auto;
+    filter:saturate(0.5)
+}
+
+
+
+
+
+@media only screen and (max-width: 768px) {}

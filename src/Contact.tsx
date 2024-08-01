@@ -51,10 +51,16 @@ function Contact() {
                                 </Row>
                             </ListGroup.Item>
                             <ListGroup.Item>
-                                <Col md={10} style={{ fontWeight: "600" }}>Anschrift</Col>
+                                <Col md={10} style={{ fontWeight: "600" }}>Büroanschrift</Col>
                                 <Col md={10}>Architekturbüro PSA</Col>
                                 <Col md={10}>Lindenstraße 14 </Col>
                                 <Col md={10}>96163 Gundelsheim </Col>
+                            </ListGroup.Item>
+                            <ListGroup.Item>
+                                <Col md={10} style={{ fontWeight: "600" }}>Regionalbüro</Col>
+                                <Col md={10}>Architekturbüro PSA</Col>
+                                <Col md={10}>Godesberger Allee 139</Col>
+                                <Col md={10}>53175 Bonn</Col>
                             </ListGroup.Item>
                         </ListGroup>
                     </Card>

@@ -8,13 +8,15 @@ function Blackcontentcenter(props: any) {
     return (
         <>
             <Row style={{ maxWidth: "100%" }} className="center-content" >
-                <Row className="home-font blackcontentcenter-background">
+                <Row className="home-font blackcontentcenter-background ">
 
                     <Col></Col>
                     <Col xs={10} md={8} className="text-center ">
-                        <h3 className="text-center" style={{ fontSize: "40px" }}>{props.title}</h3>
-                        <p style={{ fontSize: "12px" }}>
+                        <h3 className="text-center message-font-one" style={{ fontSize: "50px" }}>{props.title}</h3>
+                        <p>
+                            <div className="message-font-two" style={{ fontSize: "25px" }}>
                             {props.text1}
+                            </div>
                         </p>
                         <p>
                             {props.text2}

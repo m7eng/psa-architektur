@@ -18,8 +18,8 @@ function Imagethumbnail(props: any) {
                 <img src={imageUrl} className="imagethumbnail-full-size" />
             </div>
         )}
-            <Container className="saturation-hover imagethumbnail-bg mt-5 mb-3">
-                <Row className="home-font pt-3">
+            <div className="saturation-hover imagethumbnail-bg mt-5 mb-3">
+                <Row className="home-font ">
                     <img
                         src={props.image}
                         className="imagethumbnail-thumbnail"
@@ -27,17 +27,8 @@ function Imagethumbnail(props: any) {
                     />
                 
                 </Row>
-                <Row className="home-font">
-                    <Col></Col>
-                    <Col xs={10} md={10} className="text-justify text-center">
-                        <h3>{props.title}</h3>
-                        <p>
-                            {props.text}
-                        </p>
-                    </Col>
-                    <Col></Col>
-                </Row>
-            </Container>
+               
+            </div>
             
         </>
     );

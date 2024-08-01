@@ -1,0 +1,58 @@
+.psa-architecture{
+  color: black;
+  padding:10px;
+  border: 1px solid;
+  border-color: rgba(0, 0, 0, 0.1);
+  background-color: rgba(20, 20, 20, 0.027);
+  box-shadow: 5px 5px 2px rgba(0, 0, 0, 0.1);
+}
+.psa-architecture .title-box {
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: black;
+}
+
+.psa-architecture .subtitle-box {
+  margin-bottom: 20px;
+  color: black;
+}
+
+
+.psa-architecture .section-box {
+  padding: 20px;
+  text-align: center;
+  color: rgb(0, 0, 0);
+  margin: 5px;
+}
+
+.psa-architecture .green {
+  background-color: #99aec4; /* helles Grün */
+}
+
+.psa-architecture .yellow {
+  background-color: #93a0ac; /* helles Gelb */
+}
+
+.psa-architecture .blue {
+  background-color: #3DA5D9; /* helles Blau */
+}
+
+.psa-architecture .grey {
+  background-color: #5b636d; /* helles Blau */
+}
+
+.psa-architecture .lightgrey {
+  background-color: #a2b2c0; /* helles Blau */
+}
+
+.psa-architecture .alink {
+ color: #000000; /* helles Blau */
+}
+
+
+.psa-architecture .alink:hover {
+  color: #ffffffe3; /* helles Blau */
+}
+
+
+

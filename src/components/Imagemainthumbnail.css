@@ -1,0 +1,15 @@
+.imagethumbnail-thumbnail-main{
+    max-width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+.imagethumbnail-bg-main{
+  background-color: white;
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
+  border: 1px solid #0000002d; /* This creates a black border 2 pixels thick */
+}
+.div-content {
+  width: fit-content;
+  height: fit-content;
+  
+}

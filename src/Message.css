@@ -28,6 +28,16 @@
     font-variation-settings: "wdth" 100;
 }
 
+
+.message-font-one-big {
+    font-family: "Oswald", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 50px;
+    font-variation-settings: "wdth" 100;
+}
+
 .message-font-two {
     font-family: "Cinzel", serif;
     font-optical-sizing: auto;
@@ -36,8 +46,21 @@
     font-size: 20px;
 }
 
+.message-font-two-sm{
+    font-family: "Cinzel", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 14px;
+}
 
 
+.custom-col {
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 50%;  /* oder ein spezifischer Wert nach Bedarf */
+    padding-right: 50%; /* oder ein spezifischer Wert nach Bedarf */
+}
 .line-top {
     width: 100%;
     /* Adjust the width as needed */
@@ -94,6 +117,8 @@
     /* Adjust time as needed */
 }
 
+
+
 @keyframes slideRight {
     from {
         left: -100%;
@@ -102,4 +127,36 @@
     to {
         left: 100%;
     }
+}
+
+.msg-letter {
+    transform: translateX(0%);
+    animation: scrollIntoPlace 1s forwards;
+
+}
+.msg-type{
+    display: inline-block;
+    
+    white-space: nowrap;
+    overflow: hidden;
+    width: 0ch;
+    animation: slideIn 2s forwards;
+}
+
+@keyframes scrollIntoPlace {
+    from {
+        transform: translateX(1000%);
+    }
+    to {
+        transform: translateX(0%);
+    }
+}
+
+@keyframes slideIn {
+    from { width: 0; }
+    to { width: 100%; }
+}
+
+.m{
+    background-color: red;
 }

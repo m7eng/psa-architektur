@@ -4,7 +4,7 @@ import "./Whitecontent.css";
 function Whitecontent(props: any) {
     return (
         <>
-            <Row style={{ maxWidth: "100%" }} className="mt-2 center-content whitecontent-bg " >
+            <Row style={{  }} className="mt-2 center-content whitecontent-bg content-width" >
                 <Row className="home-font">
                     <Col></Col>
                     <Col xs={10} md={8} className="text-justify ">

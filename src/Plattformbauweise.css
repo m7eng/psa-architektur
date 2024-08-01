@@ -1,0 +1,12 @@
+@media only screen and (max-width: 768px) {
+    .small-font-description{
+        font-size: small;
+    }
+}
+.carousel-img-gallery {
+    max-width: 500px; /* Stellt die Breite des Containers sicher */
+    height: 500px; /* Feste Höhe */
+    object-fit: fill; /* Sorgt dafür, dass das Bild den Container bedeckt, ohne skaliert zu werden */
+    filter: saturate(0.25);
+    
+}

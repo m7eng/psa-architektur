@@ -66,51 +66,8 @@ function Gallerie() {
 
             <Blackcontent title="Gallerie" />
 
-            <Whitecontent title="Modulares Bauweise" />
 
-            <Row className="center-content mx-2">
-                <Col className="mx-2">
-                    <Imagethumbnail image={modbw1} />
-                </Col>
-                <Col className="mx-2">
-                    <Imagethumbnail image={modbw2} />
-                </Col>
-                <Col className="mx-2" >
-                    <Imagethumbnail image={modbw3} />
-                </Col>
-            </Row>
-
-            <Whitecontent title="Animationen Modulare Bauweise" />
-
-            <Row className="center-content mx-2">
-                <Col className="mx-2">
-                    <Imagethumbnail image={mod1} />
-                </Col>
-                <Col className="mx-2">
-                    <Imagethumbnail image={mod2} />
-                </Col>
-                <Col className="mx-2" >
-                    <Imagethumbnail image={mod3} />
-                </Col>
-            </Row>
-            <Whitecontent title="Beispiele Modulare Bauweise" />
-
-            <Row className="center-content mx-2">
-                <Col className="mx-2">
-                    <Imagethumbnail image={im3} text="Beispiel 1 Mikrohaus" />
-                </Col>
-                <Col className="mx-2">
-                    <Imagethumbnail image={im4} text="Beispiel 2 Mikrohaus" />
-                </Col>
-                <Col className="mx-2" >
-                    <Imagethumbnail image={im5} text="Mikrohaus, Innenperspektive" />
-                </Col>
-                <Col className="mx-2" >
-                    <Imagethumbnail image={im6} text="Mikrohaus aus 4 Modulen" />
-                </Col>
-
-            </Row>
-
+        
             <Whitecontent title="Plattformbauweise / Elementiertes Bauen" />
 
             <Row className="center-content mx-2">
