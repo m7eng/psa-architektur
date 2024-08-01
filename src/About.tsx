@@ -12,6 +12,7 @@ import imgArrow from "./assets/arrow.png";
 import imgProjekt from "./assets/project.png";
 import imgSanierung from "./assets/sanierung.png";
 import imgArchitektur from "./assets/architektur.png";
+import AltWhitecontent from "./components/AltWhitecontent";
 function About() {
 
     return (
@@ -28,10 +29,10 @@ function About() {
 
             </Row>
 
-            <Whitecontent title="Projekt Entwicklung" text1="Das Büro PSA ist auf die umfassende Entwicklung von Bauprojekten spezialisiert. Es bietet individuelle Konzepterstellung, detaillierte Planungsprozesse und eine nahtlose Umsetzung. Mit Fokus auf nachhaltige und innovative Lösungen werden Ihre Ideen in einzigartige, funktionale und ästhetisch ansprechende Bauwerke transformiert." image={imgProjekt} />
-            <Whitecontent title="Sanierung" text1="Das Büro PSA bietet umfassende Sanierungsdienstleistungen, die darauf abzielen, den Wert und die Lebensdauer bestehender Bauten zu steigern. Dabei werden modernste Technologien und Materialien eingesetzt, um Energieeffizienz, Funktionalität und Ästhetik zu verbessern, während gleichzeitig der historische Charakter und die Strukturintegrität bewahrt wird." image={imgSanierung} />
-            <Whitecontent title="Architektur" text1="Es wird aufzukunftsweisende Konzepte gesetzt, um den Anforderungen moderner Bauvorhaben gerecht zu werden. Die Expertise erstreckt sich über modulare Bauweise, elementiertes Bauen und Plattformbauweise, mit denen  Flexibilität, Effizienz und Nachhaltigkeit in unsere Projekte integriert werden." image={imgArchitektur} />
-            <Whitecontent title="Über mich" text1="Architekt aus Profession, mit Erfahrungen im Projektmanagement auf der Auftraggeber und Auftragnehmerseite sowie im öffentlichen Dienst. Erfahrungen im Vertrieb von Wohnimmobilien. Lösungsorientiert und sachbezozen denkend. Fähig auch komplexe und schwierige Sachverhalte schnell zu erfassen, fachlich präzise zu beschreiben und vor Publikum zu präsentietren." />
+            <AltWhitecontent title="Projekt Entwicklung" text1="Das Büro PSA ist auf die umfassende Entwicklung von Bauprojekten spezialisiert. Es bietet individuelle Konzepterstellung, detaillierte Planungsprozesse und eine nahtlose Umsetzung. Mit Fokus auf nachhaltige und innovative Lösungen werden Ihre Ideen in einzigartige, funktionale und ästhetisch ansprechende Bauwerke transformiert." image={imgProjekt} />
+            <AltWhitecontent title="Sanierung" text1="Das Büro PSA bietet umfassende Sanierungsdienstleistungen, die darauf abzielen, den Wert und die Lebensdauer bestehender Bauten zu steigern. Dabei werden modernste Technologien und Materialien eingesetzt, um Energieeffizienz, Funktionalität und Ästhetik zu verbessern, während gleichzeitig der historische Charakter und die Strukturintegrität bewahrt wird." image={imgSanierung} />
+            <AltWhitecontent title="Architektur" text1="Es wird aufzukunftsweisende Konzepte gesetzt, um den Anforderungen moderner Bauvorhaben gerecht zu werden. Die Expertise erstreckt sich über modulare Bauweise, elementiertes Bauen und Plattformbauweise, mit denen  Flexibilität, Effizienz und Nachhaltigkeit in unsere Projekte integriert werden." image={imgArchitektur} />
+            <Whitecontent title="Der Gründer und Geschäftsführer" text1="Architekt aus Profession, mit Erfahrungen im Projektmanagement auf der Auftraggeber und Auftragnehmerseite sowie im öffentlichen Dienst. Erfahrungen im Vertrieb von Wohnimmobilien. Lösungsorientiert und sachbezozen denkend. Fähig auch komplexe und schwierige Sachverhalte schnell zu erfassen, fachlich präzise zu beschreiben und vor Publikum zu präsentietren." />
             <Col xs={8} md={8} className="aboutcard  mb-2 mt-4">
                 <Aboutcard name="Holger Gurcke" cv1="Geschäftsführer PSA" avatar={avatar1} />
             </Col>

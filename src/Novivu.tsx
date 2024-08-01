@@ -101,11 +101,11 @@ function Novivu() {
                 text1="Die Nutzung des patentrechtlich geschützten Holzmodul-Baukastensystems basierend auf dem Grundmodul „Orthogon“, als Basis für die serielle Holzmodulplanung, wird von Architekt Holger Gurcke (Patentinhaber) der NOVIVU Ltd., basierend auf vertraglicher Vereinbarung, zur Verfügung gestellt."
                 text2="Im Patentantrag ist das System „Orthogon“ mit folgenden geschützten Eigenschaften und Verwendungsmöglichkeiten beschrieben:"
                 image={image13}
-                
+
             />
-            
-         
- 
+
+
+
             <Whitecontent title="Geschützte Eigenschaften und Verwendungsmöglichkeiten"
                 text1="1. Holzmodule deren Länge die doppelte Breite beträgt."
                 text2="2. Das Planungsraster resultierend aus den Modulmaßen."
@@ -171,10 +171,12 @@ function Novivu() {
 
                 </Row>
             </Container>
-
+<br /><br />
             <Whitecontent title="Propositum"
                 text1="Mit einer beschränkten Anzahl an Modulen eine maximale Anzahl an Bauaufgaben lösen!" />
-
+<br /><br />
+                
+            <Whitecontent title="Modellhafte Darstellung"></Whitecontent>
             <Container>
                 <Row className="center-content">
                     <Col className="mx-1">
@@ -194,19 +196,20 @@ function Novivu() {
 
 
 
-            <Whitecontent title=""
-                text1="Die Platten verfügen aufgrund ihrer Bauweise über eine hohe Luftdichtheit. Zum Einsatz kommen Fichten- und/oder Kiefernholz. Es werden der Boden, die Wände und die Decke des jeweiligen Moduls sowie der sonstigen Räume aus CLT-Platten hergestellt. Die jeweiligen Dimensionen werden über die statischen Berechnungen sowie aus den Anforderungen des Brandschutzes ermittelt und dementsprechend eingebaut.                                                                          Die Moduleinheiten werden im Werk komplett montiert und ausgebaut. Durch den Einsatz der CLT-Platten entsteht eine stabile Raumzelle, die durch ihre Bauart für den Transport zur und für die Montage auf der Baustelle sehr gut geeignet sind."
-            />
+
 
             <Container>
                 <Row className="center-content">
-                    
+
                     <Col className="mx-1">
                         <ImageboardResize image={image16} text="Das Orthogon-Grundmodul" />
                     </Col>
                     <Col className="mx-1">
                         <ImageboardResize image={image15} text="Das Orthogon Planungsraster" />
                     </Col>
+                    <Whitecontent title=""
+                        text1="Die CLT-Platten verfügen aufgrund ihrer Bauweise über eine hohe Luftdichtheit. Zum Einsatz kommen Fichten- und/oder Kiefernholz. Es werden der Boden, die Wände und die Decke des jeweiligen Moduls sowie der sonstigen Räume aus CLT-Platten hergestellt. Die jeweiligen Dimensionen werden über die statischen Berechnungen sowie aus den Anforderungen des Brandschutzes ermittelt und dementsprechend eingebaut.                                                                          Die Moduleinheiten werden im Werk komplett montiert und ausgebaut. Durch den Einsatz der CLT-Platten entsteht eine stabile Raumzelle, die durch ihre Bauart für den Transport zur und für die Montage auf der Baustelle sehr gut geeignet sind."
+                    />
                     <Col className="mx-1">
                         <ImageboardResize image={image14} text="ORTHOGON-Modulmodell" />
                     </Col>
@@ -217,7 +220,7 @@ function Novivu() {
                         <ImageboardResize image={image18} text="Modulmodell Mikrohaus aus 4 Modulen" />
                     </Col>
                     <Col className="mx-1">
-                        <ImageboardResize image={image19} text="Beispiel Mikrohaus (ca. 75qm" />
+                        <ImageboardResize image={image19} text="Beispiel Mikrohaus (ca. 80qm" />
                     </Col>
                     <Col className="mx-1">
                         <ImageboardResize image={image20} text="Beispiel Planung EG Wohngebäude " />
@@ -234,31 +237,31 @@ function Novivu() {
 
                 </Row>
             </Container>
-   
+
 
             <Row className="home-font mt-5">
-                    <Col></Col>
-                    <Col xs={10} md={10} lg={3} className="text-center center-content button-erst">
-                        <p className="my-font-one">
-                            <a href="/plattformbauweise" className="a-whitebg" style={{ fontSize: "25px" }}>Zur Plattform Bauweise
+                <Col></Col>
+                <Col xs={10} md={10} lg={3} className="text-center center-content button-erst">
+                    <p className="my-font-one">
+                        <a href="/plattformbauweise" className="a-whitebg" style={{ fontSize: "25px" }}>Zur Plattform Bauweise
 
-                                <img
-                                    src={imgArrow}
-                                    alt="Mirrored"
-                                    style={{
-                                        height: "25px",
-                                        marginLeft: "10px",
-                                        transform: "scaleX(-1)"
-                                    }}
-                                />
-                            </a>
-                        </p>
-                    </Col>
-                    <Col></Col>
-                </Row>
+                            <img
+                                src={imgArrow}
+                                alt="Mirrored"
+                                style={{
+                                    height: "25px",
+                                    marginLeft: "10px",
+                                    transform: "scaleX(-1)"
+                                }}
+                            />
+                        </a>
+                    </p>
+                </Col>
+                <Col></Col>
+            </Row>
 
 
-            
+
             <Row className="mt-5">
                 <Footer />
             </Row>

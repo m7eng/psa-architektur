@@ -1,0 +1,19 @@
+.whitecontent-bg{
+    background-color: rgba(255, 255, 255, 0.03);
+    margin-top: 10px;
+    margin-bottom: 10px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+@media (min-width: 576px) {
+    .content-width {
+        max-width: 100%;
+      }
+  }
+  
+@media (min-width: 992px) {
+    .content-width {
+      max-width: 75%;
+    }
+  }
