@@ -1,139 +1,418 @@
+/* ═══════════════════════════════════════════
+   PSA Header — Modern Architectural Style
+   ═══════════════════════════════════════════ */
 
-.font-shadow {
-    font-size: 25px;
-    color: rgb(202, 202, 202);
-    text-shadow: 2px 2px 6px rgb(0, 0, 0);
+/* ── Fonts ── */
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&family=Playfair+Display:wght@400;500;600;700&display=swap");
+
+/* ── Variables ── */
+:root {
+  --header-bg: rgba(23, 23, 26, 0.92);
+  --header-blur: 20px;
+  --accent-gold: #c9a96e;
+  --accent-gold-light: #e4ca98;
+  --text-primary: #f0ede8;
+  --text-secondary: rgba(240, 237, 232, 0.55);
+  --text-hover: #ffffff;
+  --dropdown-bg: rgba(18, 18, 22, 0.95);
+  --dropdown-hover: rgba(201, 169, 110, 0.1);
+  --border-subtle: rgba(255, 255, 255, 0.06);
+  --transition-smooth: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-.navbar-toggler:focus {
-    /*Below line will remove the border from the icon
-    I have used bootstrap icon here */
-    /* This will only remove the shadow effect */
-    /* Border is still there */
-    /* if you don't want any border then set the property equals to zero */
-    border: 0 !important;
-    box-shadow: none !important;
-
-    /* This will remove the rounded corner(radious-border)
-    and give square border */
-    /* border-radius: 0 !important; */
+/* ── Base Navbar ── */
+.header-navbar {
+  background: var(--header-bg) !important;
+  backdrop-filter: blur(var(--header-blur)) saturate(1.6);
+  -webkit-backdrop-filter: blur(var(--header-blur)) saturate(1.6);
+  border-bottom: 1px solid var(--border-subtle);
+  padding: 0 !important;
+  transition: background 0.4s var(--transition-smooth);
 }
 
-.navbar-icon {
-    content: url("./assets/menuico.png");
-    filter: opacity(0.75);
+/* ── Accent Line ── */
+.header-accent-line {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    var(--accent-gold) 30%,
+    var(--accent-gold-light) 50%,
+    var(--accent-gold) 70%,
+    transparent 100%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 6s ease-in-out infinite;
+  opacity: 0.7;
 }
 
-.navbar-toggler {
-    /* This will completely remove border from the icon */
-    /* If you need border for the icon then comment this code */
-    border: 0 !important;
-
-    /* if you want to check the border please uncomment below code */
-    /* border-color: yellow !important; */
+@keyframes shimmer {
+  0%,
+  100% {
+    background-position: -200% 0;
+  }
+  50% {
+    background-position: 200% 0;
+  }
 }
 
+/* ── Container ── */
+.header-container {
+  padding: 0.65rem 2.5rem !important;
+}
+
+@media (max-width: 991px) {
+  .header-container {
+    padding: 0.65rem 1.25rem !important;
+  }
+}
+
+/* ── Brand ── */
+.brand-link {
+  text-decoration: none !important;
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0;
+}
+
+.brand-text {
+  font-family: "Playfair Display", serif;
+  font-weight: 600;
+  font-size: 1.65rem;
+  letter-spacing: 0.12em;
+  color: var(--text-primary);
+  transition: color 0.3s ease;
+}
+
+.brand-dot {
+  font-family: "Playfair Display", serif;
+  font-weight: 700;
+  font-size: 2rem;
+  color: var(--accent-gold);
+  line-height: 1;
+  transition: transform 0.3s var(--transition-smooth);
+}
+
+.brand-link:hover .brand-text {
+  color: var(--text-hover);
+}
+
+.brand-link:hover .brand-dot {
+  transform: scale(1.3);
+}
+
+/* ── Hamburger (custom animated) ── */
+.header-toggler {
+  border: none !important;
+  box-shadow: none !important;
+  padding: 0.5rem;
+  background: transparent !important;
+}
+
+.header-toggler .navbar-toggler-icon {
+  display: none;
+}
+
+.hamburger {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  width: 26px;
+  cursor: pointer;
+}
+
+.hamburger span {
+  display: block;
+  height: 2px;
+  background: var(--text-primary);
+  border-radius: 2px;
+  transition: all 0.35s var(--transition-smooth);
+  transform-origin: center;
+}
+
+.hamburger span:nth-child(1) {
+  width: 100%;
+}
+.hamburger span:nth-child(2) {
+  width: 70%;
+}
+.hamburger span:nth-child(3) {
+  width: 100%;
+}
+
+.hamburger.active span:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+.hamburger.active span:nth-child(2) {
+  opacity: 0;
+  width: 0;
+}
+.hamburger.active span:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+.hamburger:hover span {
+  background: var(--accent-gold);
+}
+
+.hamburger:hover span:nth-child(2) {
+  width: 100%;
+}
+
+/* ── Nav Items ── */
+.nav-item-custom {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 400;
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  position: relative;
+}
+
+.nav-item-custom > .nav-link,
+.nav-item-custom.nav-link {
+  color: var(--text-secondary) !important;
+  padding: 0.5rem 0.85rem !important;
+  transition: color 0.3s ease;
+}
+
+.nav-item-custom > .nav-link:hover,
+.nav-item-custom.nav-link:hover,
+.nav-item-custom > .nav-link:focus,
+.nav-item-custom.nav-link:focus {
+  color: var(--text-hover) !important;
+}
+
+/* Underline hover effect */
+.nav-item-custom.nav-link::after {
+  content: "";
+  position: absolute;
+  bottom: 0.25rem;
+  left: 0.85rem;
+  right: 0.85rem;
+  height: 1px;
+  background: var(--accent-gold);
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.35s var(--transition-smooth);
+}
+
+.nav-item-custom.nav-link:hover::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+/* ── CTA (Kontakt) ── */
+.nav-cta.nav-link {
+  color: var(--accent-gold) !important;
+  border: 1px solid rgba(201, 169, 110, 0.3);
+  border-radius: 4px;
+  padding: 0.4rem 1.2rem !important;
+  margin-left: 0.5rem;
+  transition: all 0.3s var(--transition-smooth);
+}
+
+.nav-cta.nav-link:hover {
+  background: rgba(201, 169, 110, 0.12);
+  border-color: var(--accent-gold);
+  color: var(--accent-gold-light) !important;
+}
+
+@media (max-width: 991px) {
+  .nav-cta.nav-link {
+    margin-left: 0;
+    margin-top: 0.5rem;
+    text-align: center;
+  }
+}
+
+/* ── Dropdowns ── */
+.nav-dropdown-custom .dropdown-toggle {
+  color: var(--text-secondary) !important;
+  font-family: "DM Sans", sans-serif;
+  font-weight: 400;
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.nav-dropdown-custom .dropdown-toggle:hover,
+.nav-dropdown-custom.show .dropdown-toggle {
+  color: var(--text-hover) !important;
+}
+
+.nav-dropdown-custom .dropdown-toggle::after {
+  border: none;
+  content: "›";
+  font-size: 1rem;
+  vertical-align: middle;
+  margin-left: 0.3rem;
+  transition: transform 0.3s var(--transition-smooth);
+  display: inline-block;
+}
+
+.nav-dropdown-custom.show .dropdown-toggle::after {
+  transform: rotate(90deg);
+}
+
+.nav-dropdown-custom .dropdown-menu {
+  background: var(--dropdown-bg) !important;
+  backdrop-filter: blur(24px) saturate(1.4);
+  -webkit-backdrop-filter: blur(24px) saturate(1.4);
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+  padding: 0.5rem 0;
+  margin-top: 0.5rem !important;
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.4), 0 0 0 1px rgba(255, 255, 255, 0.03);
+  animation: dropdownFadeIn 0.25s var(--transition-smooth);
+  min-width: 220px;
+}
+
+@keyframes dropdownFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.nav-dropdown-custom .dropdown-menu .dropdown-item {
+  font-family: "DM Sans", sans-serif;
+  font-size: 0.82rem;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  color: var(--text-secondary) !important;
+  padding: 0.55rem 1.25rem;
+  transition: all 0.2s ease;
+  background: transparent !important;
+  position: relative;
+}
+
+.nav-dropdown-custom .dropdown-menu .dropdown-item::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%) scaleY(0);
+  width: 2px;
+  height: 60%;
+  background: var(--accent-gold);
+  border-radius: 2px;
+  transition: transform 0.25s var(--transition-smooth);
+}
+
+.nav-dropdown-custom .dropdown-menu .dropdown-item:hover {
+  color: var(--text-hover) !important;
+  background: var(--dropdown-hover) !important;
+  padding-left: 1.5rem;
+}
+
+.nav-dropdown-custom .dropdown-menu .dropdown-item:hover::before {
+  transform: translateY(-50%) scaleY(1);
+}
+
+.nav-dropdown-custom .dropdown-divider {
+  border-color: var(--border-subtle);
+  margin: 0.3rem 1rem;
+}
+
+/* ── Mobile Collapse ── */
+@media (max-width: 991px) {
+  .navbar-collapse {
+    padding: 1rem 0 1.5rem;
+    border-top: 1px solid var(--border-subtle);
+    margin-top: 0.65rem;
+  }
+
+  .nav-item-custom.nav-link::after {
+    display: none;
+  }
+
+  .nav-item-custom > .nav-link,
+  .nav-item-custom.nav-link {
+    padding: 0.6rem 0 !important;
+    font-size: 0.9rem;
+  }
+
+  .nav-dropdown-custom .dropdown-menu {
+    background: transparent !important;
+    backdrop-filter: none;
+    border: none;
+    box-shadow: none;
+    padding-left: 1rem;
+    margin-top: 0 !important;
+    animation: none;
+  }
+
+  .nav-dropdown-custom .dropdown-menu .dropdown-item {
+    padding: 0.45rem 0.75rem;
+  }
+
+  .nav-dropdown-custom .dropdown-menu .dropdown-item:hover {
+    padding-left: 1rem;
+  }
+}
+
+/* ── Hidden Utility ── */
+.header-hidden {
+  visibility: collapse;
+}
+
+/* ── Legacy support classes (keep for compatibility) ── */
 .message-font-one {
-    font-family: "Oswald", sans-serif;
-    font-optical-sizing: auto;
-    font-weight: 400;
-    font-style: normal;
-    font-variation-settings: "wdth" 100;
+  font-family: "DM Sans", sans-serif;
+  font-weight: 400;
 }
-
 
 .message-font-two {
-    font-family: "Cinzel", serif;
-    font-optical-sizing: auto;
-    font-weight: 400;
-    font-style: normal;
-    font-size: 20px;
+  font-family: "Playfair Display", serif;
+  font-weight: 400;
+  font-size: 20px;
 }
 
-.header-background {
-    background-color: rgba(0, 0, 0, 0.856);
-    backdrop-filter: blur(6px);
-
-
-}
-
-.header-hidden {
-visibility: collapse;
-}
-
-
-
-.hover:hover {
-    color: wheat
-}
-
-.fill {
-    min-height: 100%;
-    height: 100%;
-}
-
-.line-top {
-    width: 100%;
-    /* Adjust the width as needed */
-    height: 1px;
-    /* Adjust the thickness of the line */
-    background-color: rgba(255, 255, 255, 0.075);
-    /* Color of the line */
-    position: relative;
-    overflow: hidden;
-    /* Ensures the line animation is contained within the div boundaries */
-}
-
+/* ── Decorative lines (kept from original, refined) ── */
+.line-top,
 .line-bottom {
-    width: 100%;
-    /* Adjust the width as needed */
-    height: 1px;
-    /* Adjust the thickness of the line */
-    background-color: rgba(255, 255, 255, 0.075);
-    /* Color of the line */
-    position: relative;
-    overflow: hidden;
-    /* Ensures the line animation is contained within the div boundaries */
+  width: 100%;
+  height: 1px;
+  background-color: var(--border-subtle);
+  position: relative;
+  overflow: hidden;
 }
 
-.line-top::before {
-    content: '';
-    position: absolute;
-    top: 0;
-    left: -100%;
-    /* Start from the left */
-    width: 100%;
-    /* Full width of the parent */
-    height: 100%;
-    /* Full height of the parent */
-    background-color: rgb(240, 197, 133);
-    /* Color of the moving line */
-    animation: slideRight 5s infinite;
-    /* Adjust time as needed */
+.line-top::before,
+.line-bottom::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--accent-gold),
+    transparent
+  );
+  animation: lineSlide 5s infinite;
 }
 
 .line-bottom::before {
-    content: '';
-    position: absolute;
-    top: 0;
-    left: -100%;
-    /* Start from the left */
-    width: 100%;
-    /* Full width of the parent */
-    height: 100%;
-    /* Full height of the parent */
-    background-color: rgb(240, 197, 133);
-    /* Color of the moving line */
-    animation: slideRight 6s infinite;
-    /* Adjust time as needed */
+  animation-duration: 6s;
 }
 
-@keyframes slideRight {
-    from {
-        left: -100%;
-    }
-
-    to {
-        left: 100%;
-    }
+@keyframes lineSlide {
+  from {
+    left: -100%;
+  }
+  to {
+    left: 100%;
+  }
 }

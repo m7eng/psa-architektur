@@ -1,58 +1,124 @@
-import { Col, Container, Nav, NavDropdown, Navbar, Row } from "react-bootstrap";
-import "./Header.css"
-import psalogo from "./assets/logo.png"
+import { Nav, NavDropdown, Navbar, Container } from "react-bootstrap";
+import "./Header.css";
 import { Link } from "react-router-dom";
 import { useState } from "react";
+
 function Header() {
-    const [expanded, setExpanded] = useState<boolean>(false);
+  const [expanded, setExpanded] = useState<boolean>(false);
 
-    // Funktion zum Umschalten des Expanded-Zustands
-    const toggleNavbar = () => setExpanded(!expanded);
+  const toggleNavbar = () => setExpanded(!expanded);
+  const closeNavbar = () => setExpanded(false);
 
-    // Funktion zum Schließen der Navbar, wenn ein Link geklickt wird
-    const closeNavbar = () => setExpanded(false);
-    const openNavbar = () => setExpanded(true);
+  return (
+    <Navbar
+      expand="lg"
+      className="header-navbar"
+      data-bs-theme="dark"
+      expanded={expanded}
+      fixed="top"
+    >
+      {/* Animated accent line at top */}
+      <div className="header-accent-line" />
 
-    return (
-        <>
+      <Container fluid className="header-container">
+        <Navbar.Brand className="header-brand">
+          <Link to="/start" className="brand-link" onClick={closeNavbar}>
+            <span className="brand-text">PSA</span>
+            <span className="brand-dot">.</span>
+          </Link>
+        </Navbar.Brand>
 
-            <Navbar expand="lg" className="header-background" data-bs-theme="dark" expanded={expanded} fixed="top">
-                <Container fluid className="mx-5 ">
-                    <Navbar.Brand> <Link to="/start">
-                        <span className="message-font-one">PSA </span>
-                        <span className="message-font-two-sm">Projektentwicklung</span>
-                    </Link></Navbar.Brand>
-                    <Navbar.Toggle onClick={() => toggleNavbar()}> <span className="navbar-icon"></span></Navbar.Toggle>
-                    <Navbar.Collapse id="basic-navbar-nav">
-                        <Nav className="me-auto">
-                            <Nav.Link href="/start" className="text-light message-font-one"> Home</Nav.Link>
+        <Navbar.Toggle
+          onClick={toggleNavbar}
+          className="header-toggler"
+          aria-controls="main-nav"
+        >
+          <div className={`hamburger ${expanded ? "active" : ""}`}>
+            <span />
+            <span />
+            <span />
+          </div>
+        </Navbar.Toggle>
 
-                            <Nav.Link href="/ueber-uns" className="text-light message-font-one" >Das Büro</Nav.Link>
-                            <Nav.Link href="/novivu" className="text-light message-font-one"> Novivu</Nav.Link>
-                            <NavDropdown title={<span style={{ color: "#FFFF" }}>Bauweisen</span>} id="navbarScrollingDropdown" className="message-font-one ">
-                                
-                                <NavDropdown.Item href="/plattformbauweise" className="text-light message-font-one" >Plattform Bauweise</NavDropdown.Item>
-                                <NavDropdown.Item href="/elementiertebauweise" className="text-light message-font-one" >Elementierte Bauweise</NavDropdown.Item>
-                                <NavDropdown.Item href="/modularebauweise" className="text-light message-font-one" >Modulare Bauweise</NavDropdown.Item>
-                            </NavDropdown>
+        <Navbar.Collapse id="main-nav">
+          <Nav className="ms-auto align-items-lg-center gap-lg-1">
+            <Nav.Link
+              href="/start"
+              className="nav-item-custom"
+              onClick={closeNavbar}
+            >
+              Übersicht
+            </Nav.Link>
 
-                            <NavDropdown title={<span style={{ color: "#FFFF" }}>Sonstiges</span>} id="navbarScrollingDropdown" className="message-font-one header-hidden ">
-                                <NavDropdown.Item href="/start" className="text-light message-font-one" >Möbelprojekte</NavDropdown.Item>
-                                <NavDropdown.Item href="/start" className="text-light message-font-one" >Kooperierende Unternehmen</NavDropdown.Item>
-                            </NavDropdown>
-                            <Nav.Link href="/sanierung" className="text-light message-font-one">Sanierung</Nav.Link>
-                            <Nav.Link href="/kontakt" className="text-light message-font-one" >Kontakt</Nav.Link>
+            <Nav.Link
+              href="/ueber-uns"
+              className="nav-item-custom"
+              onClick={closeNavbar}
+            >
+              Das Büro
+            </Nav.Link>
 
+            <Nav.Link
+              href="/novivu"
+              className="nav-item-custom"
+              onClick={closeNavbar}
+            >
+              Projektentwicklung
+            </Nav.Link>
 
-                        </Nav>
-                    </Navbar.Collapse>
-                </Container>
-            </Navbar>
+            <Nav.Link
+              href="/sanierung"
+              className="nav-item-custom"
+              onClick={closeNavbar}
+            >
+              Sanierung
+            </Nav.Link>
 
+            <NavDropdown
+              title="Architektur"
+              id="dropdown-architektur"
+              className="nav-item-custom nav-dropdown-custom"
+            >
+              <NavDropdown.Item href="/plattformbauweise" onClick={closeNavbar}>
+                Plattform Bauweise
+              </NavDropdown.Item>
+              <NavDropdown.Item
+                href="/elementiertebauweise"
+                onClick={closeNavbar}
+              >
+                Elementierte Bauweise
+              </NavDropdown.Item>
+              <NavDropdown.Item href="/modularebauweise" onClick={closeNavbar}>
+                Modulare Bauweise
+              </NavDropdown.Item>
+              <NavDropdown.Divider />
+              <NavDropdown.Item href="/moebel" onClick={closeNavbar}>
+                Möbel
+              </NavDropdown.Item>
+            </NavDropdown>
 
+            <NavDropdown
+              title="Sonstiges"
+              id="dropdown-sonstiges"
+              className="nav-item-custom nav-dropdown-custom header-hidden"
+            >
+              <NavDropdown.Item href="/start" onClick={closeNavbar}>
+                Kooperierende Unternehmen
+              </NavDropdown.Item>
+            </NavDropdown>
 
-        </>
-
-    )
+            <Nav.Link
+              href="/kontakt"
+              className="nav-item-custom nav-cta"
+              onClick={closeNavbar}
+            >
+              Kontakt
+            </Nav.Link>
+          </Nav>
+        </Navbar.Collapse>
+      </Container>
+    </Navbar>
+  );
 }
+
 export default Header;

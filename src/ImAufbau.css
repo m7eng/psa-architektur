@@ -1,0 +1,8 @@
+.footerFixed {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 103%;
+        z-index: 1000; /* Damit der Footer immer oben bleibt, falls andere Elemente überlappen */
+    
+}

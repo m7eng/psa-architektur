@@ -12,6 +12,7 @@ import img4 from "./assets/psacontent/sanierung/san4.png"
 import imgArrow from "./assets/arrow.png";
 
 import Imagethumbnail from "./components/Imagethumbnail";
+import MyButton from "./components/MyButton";
 
 
 function Sanierung() {
@@ -46,21 +47,9 @@ function Sanierung() {
 
             <Row className="home-font mt-5">
                 <Col></Col>
-                <Col xs={10} md={10} lg={3} className="text-center center-content button-erst">
-                    <p className="my-font-one">
-                        <a href="/kontakt" className="a-whitebg" style={{ fontSize: "25px" }}>Vereinbarung Kostenfreies Erstgespräch
+                <Col xs={10} md={10} lg={3} className="text-center center-content ">
 
-                            <img
-                                src={imgArrow}
-                                alt="Mirrored"
-                                style={{
-                                    height: "25px",
-                                    marginLeft: "10px",
-                                    transform: "scaleX(-1)"
-                                }}
-                            />
-                        </a>
-                    </p>
+                    <MyButton caption="Vereinbarung Kostenfreies Erstgespräch" link="/kontakt" />
                 </Col>
                 <Col></Col>
             </Row>

@@ -14,8 +14,27 @@ import Elementiertebauweise from './Elementiertesbauen'
 import Plattformbauweise from './Plattformbauweise'
 import Novivu from './Novivu'
 import Sanierung from './Sanierung'
+import ImAufbau from './ImAufbau'
+import ReactGA from 'react-ga4';
+import { useEffect } from 'react'
+import { useLocation } from 'react-router-dom'
+
+ReactGA.initialize("G-9XN092X84F");
+import WerteSchaffen from './Werteschaffen'
+import Blog1 from './blogs/Blog1'
+import Blog2 from './blogs/Blog2'
+import Moebel from './Moebel'
+
+/* Siehe CHATGPT https://chatgpt.com/share/67211d46-7604-8012-96e2-000699db6bdc  */
+
+
 
 function App() {
+  const location = useLocation();
+
+  useEffect(() => {
+    ReactGA.send({ hitType: "pageview", page: location.pathname + location.search });
+  }, [location]);
   return (
     <>
       <Container fluid>
@@ -34,6 +53,11 @@ function App() {
           <Route path="/gallerie" element={<Gallerie />} />
           <Route path="/sanierung" element={<Sanierung />} />
           <Route path="/novivu" element={<Novivu />} />
+          <Route path="/werteschaffen" element={<WerteSchaffen/>} />
+          <Route path="/imaufbau" element={<ImAufbau />} />
+          <Route path="/moebel" element={<Moebel />} />
+          <Route path="/blog/1" element={<Blog1 />} />
+          <Route path="/blog/2" element={<Blog2 />} />
 
 
         </Routes>

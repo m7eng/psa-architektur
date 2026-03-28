@@ -41,6 +41,7 @@ import pflg2 from "./assets/psacontent/modular/sonderbauten/pflegeeinrichtungen/
 import pflg3 from "./assets/psacontent/modular/sonderbauten/pflegeeinrichtungen/3_pflegezimmerm11.png"
 import pflg4 from "./assets/psacontent/modular/sonderbauten/pflegeeinrichtungen/4_bsparpartmenthaus.png"
 import Imagemainthumbnail from "./components/Imagemainthumbnail";
+import MyButton from "./components/MyButton";
 
 
 
@@ -160,21 +161,9 @@ function Modularebauweise() {
             
             <Row className="home-font mt-5">
                     <Col></Col>
-                    <Col xs={10} md={10} lg={3} className="text-center center-content button-erst">
-                        <p className="my-font-one">
-                            <a href="/sanierung" className="a-whitebg" style={{ fontSize: "25px" }}>Weiter zu Sanierung
-
-                                <img
-                                    src={imgArrow}
-                                    alt="Mirrored"
-                                    style={{
-                                        height: "25px",
-                                        marginLeft: "10px",
-                                        transform: "scaleX(-1)"
-                                    }}
-                                />
-                            </a>
-                        </p>
+                    <Col xs={10} md={10} lg={3} className="text-center center-content ">
+       
+                        <MyButton caption="Weiter zu Sanierung" link="/sanierung" />
                     </Col>
                     <Col></Col>
                 </Row>

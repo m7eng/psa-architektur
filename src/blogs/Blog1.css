@@ -1,0 +1,15 @@
+.blog1-meta {
+    font-family: "Oswald", sans-serif;
+    font-weight: 200;
+    font-size: 12px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.45);
+    margin-bottom: 4px;
+}
+
+@media only screen and (max-width: 768px) {
+    .small-font-description {
+        font-size: small;
+    }
+}

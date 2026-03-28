@@ -1,0 +1,80 @@
+/* ── Section divider label ─────────────────────────────── */
+.moebel-section-label {
+    background-color: rgb(38, 38, 42);
+    color: rgba(255, 255, 255, 0.35);
+    text-align: center;
+    padding: 20px 24px;
+    font-family: "Oswald", sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+/* ── Closing section (video + price + CTA) ─────────────── */
+.moebel-closing-section {
+    background-color: rgb(28, 28, 31);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 64px 24px 96px;
+    gap: 48px;
+}
+
+.moebel-section-label-inner {
+    color: rgba(255, 255, 255, 0.3);
+    font-family: "Oswald", sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    margin-bottom: -24px;
+}
+
+/* ── Video ─────────────────────────────────────────────── */
+.moebel-video {
+    width: 100%;
+    max-width: 360px;
+    height: auto;
+    display: block;
+    box-shadow: 0 12px 48px rgba(0, 0, 0, 0.6);
+}
+
+/* ── Price block ───────────────────────────────────────── */
+.moebel-price-block {
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    padding-top: 28px;
+    width: 100%;
+    max-width: 480px;
+}
+
+.moebel-price-label {
+    font-family: "Oswald", sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.3);
+    margin-bottom: 10px;
+}
+
+.moebel-price-row {
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.moebel-price-intro {
+    font-family: "Oswald", sans-serif;
+    font-size: 26px;
+    font-weight: 300;
+    color: rgb(201, 169, 110);
+    letter-spacing: 0.05em;
+}
+
+.moebel-price-regular {
+    font-size: 15px;
+    color: rgba(255, 255, 255, 0.25);
+    text-decoration: line-through;
+}

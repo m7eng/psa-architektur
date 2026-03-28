@@ -58,12 +58,12 @@ function Wohnkonzepte() {
                 <Header />
             </Row>
 
-            <Blackcontent title="NOVIVU LTd." text1="Entwickelt innovative Wohn- und Nutzungskonzepte für die Herausforderungen unserer Zeitepoche" />
+            <Blackcontent title="PSA für Novivu i.G." text1="Entwickelt innovative Wohn- und Nutzungskonzepte für die Herausforderungen unserer Zeitepoche" />
             <Whitecontent title="Präfatio"
                 text1="In jeder Lebensphase wird gewohnt. Bedürfnisse und Ansprüche sind jedoch über die Lebensphasen keine Konstante und bedürfen der Anpassung. Auch die Rahmenbedingungen in denen Wohnen realisiert werden kann und muss, verändern sich laufend.  Herausforderungen, ähnlich wie die heutigen, hat es auch zu anderen Zeitepochen gegeben. So ist zur Zeit der Industrialisierung der Bedarf an Wohnraum in den industriellen Ballungszentren, wie bspw. dem Ruhrgebiet, in kurzer Zeit enorm gestiegen und hat große soziale Nöte erzeugt."
                 text2="Männer wie Raiffeisen und Bodelschwingh setzten im Reichstag durch, dass die Industrie Wohnungen für ihre Arbeiter errichten mussten. Gleichzeitig wurde die Idee des Bausparens zur Finanzierung von Eigentum forciert. Damit gaben sie ein Beispiel dafür, wie weitsichtige Gestaltung der Rahmenbedingungen durch die Politik, eine positive Entwicklung des Wohnungsmarktes zu Gunsten von Normalverdienern gefördert werden kann."
                 text3="Bauliche Zeitzeugen aus dieser Epoche des Werkswohnungsbaus sind noch heute zu finden. In einigen Fällen sind diese Werkssiedlungen immer noch attraktive, unter Denkmalschutz stehende, Wohnquartiere."
-                text4="Den heutigen Herausforderungen zu begegnen und attraktive Wohnlösungen unter widrigen Rahmen- bedingungen für breite Bevölkerungsschichten zu entwickeln, ist auch Zielsetzung der NOVIVU."
+                text4="Den heutigen Herausforderungen zu begegnen und attraktive Wohnlösungen unter widrigen Rahmen- bedingungen für breite Bevölkerungsschichten zu entwickeln, ist auch Zielsetzung der PSA für Novivu i.G."
             />
 
 
@@ -99,7 +99,7 @@ function Wohnkonzepte() {
             />
 
             <Whitecontent title="ORTHOGON"
-                text1="Die Nutzung des patentrechtlich geschützten Holzmodul-Baukastensystems basierend auf dem Grundmodul „Orthogon“, als Basis für die serielle Holzmodulplanung, wird von Architekt Holger Gurcke (Patentinhaber) der NOVIVU, basierend auf vertraglicher Vereinbarung, zur Verfügung gestellt."
+                text1="Die Nutzung des patentrechtlich geschützten Holzmodul-Baukastensystems basierend auf dem Grundmodul „Orthogon“, als Basis für die serielle Holzmodulplanung, wird von Architekt Holger Gurcke (Patentinhaber) der Novivu, basierend auf vertraglicher Vereinbarung, zur Verfügung gestellt."
                 text2="Im Patentantrag ist das System „Orthogon“ mit folgenden geschützten Eigenschaften und Verwendungsmöglichkeiten beschrieben:"
                 image={image13}
             />

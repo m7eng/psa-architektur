@@ -1,19 +1,44 @@
-.whitecontent-bg{
-    background-color: rgba(255, 255, 255, 0.03);
-    margin-top: 10px;
-    margin-bottom: 10px;
-    padding-top: 10px;
-    padding-bottom: 10px;
+.whitecontent-bg {
+    background-color: rgb(248, 248, 248);
+    padding-top: 56px;
+    padding-bottom: 56px;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.whitecontent-bg h3 {
+    font-family: "Oswald", sans-serif;
+    font-weight: 300;
+    font-size: 22px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: rgb(20, 20, 20);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+    padding-bottom: 14px;
+    margin-bottom: 24px;
+}
+
+.whitecontent-bg p {
+    font-family: "heebolight", sans-serif;
+    font-size: 15px;
+    line-height: 1.8;
+    color: rgb(60, 60, 60);
+    margin-bottom: 16px;
+}
+
+.whitecontent-bg img {
+    filter: saturate(0.55);
+    margin-top: 32px;
 }
 
 @media (min-width: 576px) {
     .content-width {
         max-width: 100%;
-      }
-  }
-  
+    }
+}
+
 @media (min-width: 992px) {
     .content-width {
-      max-width: 75%;
+        max-width: 75%;
     }
-  }
+}

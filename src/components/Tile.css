@@ -1,0 +1,88 @@
+.tile {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 250px;
+  background-size: cover;
+  background-position: center;
+  color: white;
+  position: relative;
+  overflow: hidden;
+  border: 3px solid rgb(230, 230, 230);
+  border-radius: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 3px 5px 0px rgba(0, 0, 0, 0.3), 2px 5px 10px rgba(0, 0, 0, 0.9);
+  
+  
+}
+
+.tile:hover {
+  box-shadow: 0px 10px 0px rgba(0, 0, 0, 0.562), 4px 20px 25px rgba(0, 0, 0, 0.562);
+  transform: translateY(-6px);
+}
+
+.tile-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-size: cover;
+  background-position: center;
+  filter: blur(3px) saturate(.30);
+  transform: scale(1.05);
+  border-radius: 20px;
+  z-index: 1;
+  transition: filter 0.3s ease, transform 0.3s ease;
+}
+
+.tile:hover .tile-background {
+  filter: blur(0px); /* Entfernt den Blur beim Hover */
+  transform: scale(1.05); /* Beibehaltung der leichten Skalierung */
+}
+
+.tile-background::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(circle at top left, rgba(255, 255, 255, 0.5) 50%, rgba(255, 255, 255, 0) 40%);
+  opacity: 0.9;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  border-radius: 20px;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.tile:hover .tile-background::after {
+  transform: translate(-25px); /* Optional: Verschiebung des Glanzes */
+  opacity: 0.5; /* Änderung der Deckkraft beim Hover */
+}
+
+.tile-text {
+  position: relative;
+  z-index: 2;
+  color: rgb(235, 235, 235);
+  font-size: 26px;
+  font-weight: bold;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+  text-align: center;
+  -webkit-text-stroke: 1px rgba(0, 0, 0, 0.459);
+  width: 100%;
+  border-top: 1px solid rgb(230, 230, 230);
+  border-bottom: 1px solid rgb(230, 230, 230);
+  z-index: 1;
+  word-break: normal;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+  white-space: pre-line;
+}
+
+
+@media (max-width: 767px) {
+  .tile {
+      height: 150px;
+  }
+}

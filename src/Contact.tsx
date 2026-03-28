@@ -3,6 +3,7 @@ import { Card, Col, ListGroup, Row } from "react-bootstrap";
 import "./Contact.css"
 
 import Header from "./Header";
+import SEO from "./components/SEO";
 
 import imgTelephone from "./assets/telephone.png"
 
@@ -22,6 +23,11 @@ function Contact() {
         <>
             <Row className="mt-5 mb-5">
                 <Header />
+            <SEO
+                title="Kontakt"
+                description="Kontaktieren Sie PSA Architektur in Nürnberg. Wir beraten Sie zu Projektentwicklung, Sanierung und Architektur."
+                canonical="/kontakt"
+            />
             </Row>
 
             <Row className="home-font">

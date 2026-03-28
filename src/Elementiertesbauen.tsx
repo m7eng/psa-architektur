@@ -10,6 +10,7 @@ import Imagemainthumbnail from "./components/Imagemainthumbnail";
 import Whitecontent from "./components/Whitecontent";
 import im9 from "./assets/psacontent/2024-06-19_15-50.png"
 import imgArrow from "./assets/arrow.png";
+import MyButton from "./components/MyButton";
 
 
 function Elementiertebauweise() {
@@ -32,9 +33,8 @@ function Elementiertebauweise() {
             <Blackcontent title="Elementierte Bauweise"
                 text1="Bei der elementierten Bauweise werden die Wände vollständig in einem Werk vorgefertigt, einschließlich der Integration von Leerrohren für Elektroinstallationen und Dosen für Schalter und Steckdosen. Dies erfordert eine vollständige Elektroplanung im Voraus. Die vorgefertigten Wände werden dann mithilfe eines Schwerlastkrans auf der Baustelle montiert, möglicherweise zusammen mit vorgefertigten Decken- und Dachelementen. Dieser Ansatz ähnelt dem Zusammenbau eines Baukastens, bei dem das Haus aus vorgefertigten Einzelteilen vor Ort zusammengesetzt wird." />
 
-
-
-            <Whitecontent title="Realisierte Projekte" image={im8} text1="Fertigstellung 2000, Holzrahmebau, Fertigung durch Fa. Finnholz, Lienen / Zimmerei Weihmann, Ahnsen" />
+            <Blackcontent title="Realisierte Projekte" />
+            <Whitecontent title="2 Doppelhaushälften" text2="Fertigstellung 2000, mit 5WE c.a 300qm, WFL, Fertigung durch Fa. Finnholz, Lienen / Zimmerei Weihmann, Ahnsen" image={im8} />
 
 
             <Whitecontent title="Gemeindezentrum Obernkirchen / Vehlen"
@@ -70,25 +70,13 @@ function Elementiertebauweise() {
 
 
             <Row className="home-font mt-5">
-                    <Col></Col>
-                    <Col xs={10} md={10} lg={3} className="text-center center-content button-erst">
-                        <p className="my-font-one">
-                            <a href="/modularebauweise" className="a-whitebg" style={{ fontSize: "25px" }}>Zur Modularen Bauweise
+                <Col></Col>
+                <Col xs={10} md={10} lg={3} className="text-center center-content ">
 
-                                <img
-                                    src={imgArrow}
-                                    alt="Mirrored"
-                                    style={{
-                                        height: "25px",
-                                        marginLeft: "10px",
-                                        transform: "scaleX(-1)"
-                                    }}
-                                />
-                            </a>
-                        </p>
-                    </Col>
-                    <Col></Col>
-                </Row>
+                    <MyButton caption="Zur Modularen Bauweise" link="/modularebauweise" />
+                </Col>
+                <Col></Col>
+            </Row>
 
             <Row className="mt-5">
                 <Footer />

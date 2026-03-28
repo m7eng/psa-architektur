@@ -101,4 +101,85 @@ font-variation-settings: "wdth" 100;
 }
 
 
+.blog-section-title {
+    font-family: "Oswald", sans-serif;
+    font-weight: 400;
+    font-size: 22px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgb(40, 40, 40);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.15);
+    padding-bottom: 10px;
+}
+
+.blog-card-link {
+    text-decoration: none;
+    color: inherit;
+}
+
+.blog-card {
+    background-color: white;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    box-shadow: 2px 4px 12px rgba(0, 0, 0, 0.08);
+    transition: box-shadow 0.2s ease, transform 0.2s ease;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+}
+
+.blog-card .blog-card-body {
+    flex: 1;
+}
+
+.blog-card:hover {
+    box-shadow: 4px 8px 20px rgba(0, 0, 0, 0.15);
+    transform: translateY(-2px);
+}
+
+.blog-card-img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    filter: saturate(0.6);
+}
+
+.blog-card-body {
+    padding: 18px 20px 20px;
+}
+
+.blog-card-date {
+    font-family: heebolight, sans-serif;
+    font-size: 12px;
+    color: rgb(130, 130, 130);
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.blog-card-title {
+    font-family: "Oswald", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    color: rgb(20, 20, 20);
+    margin-bottom: 10px;
+    line-height: 1.3;
+}
+
+.blog-card-text {
+    font-family: heebolight, sans-serif;
+    font-size: 14px;
+    color: rgb(80, 80, 80);
+    line-height: 1.6;
+    margin-bottom: 14px;
+}
+
+.blog-card-read-more {
+    font-family: "Oswald", sans-serif;
+    font-size: 13px;
+    font-weight: 400;
+    color: rgb(40, 40, 40);
+    letter-spacing: 0.05em;
+}
+
 @media only screen and (max-width: 768px) {}

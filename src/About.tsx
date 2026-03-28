@@ -13,12 +13,19 @@ import imgProjekt from "./assets/project.png";
 import imgSanierung from "./assets/sanierung.png";
 import imgArchitektur from "./assets/architektur.png";
 import AltWhitecontent from "./components/AltWhitecontent";
+import MyButton from "./components/MyButton";
+import SEO from "./components/SEO";
 function About() {
 
     return (
         <>
 
             <Header />
+            <SEO
+                title="Über uns"
+                description="Das Architekturbüro PSA – Architekt Holger Gurcke. Über 30 Jahre Erfahrung in Projektentwicklung, modularem Bauen und Sanierung. Gegründet 1994 in Nürnberg."
+                canonical="/ueber-uns"
+            />
             <Row className="home-font">
 
                 <Blackcontent title="Das Büro PSA..."
@@ -31,7 +38,7 @@ function About() {
 
             <AltWhitecontent title="Projekt Entwicklung" text1="Das Büro PSA ist auf die umfassende Entwicklung von Bauprojekten spezialisiert. Es bietet individuelle Konzepterstellung, detaillierte Planungsprozesse und eine nahtlose Umsetzung. Mit Fokus auf nachhaltige und innovative Lösungen werden Ihre Ideen in einzigartige, funktionale und ästhetisch ansprechende Bauwerke transformiert." image={imgProjekt} />
             <AltWhitecontent title="Sanierung" text1="Das Büro PSA bietet umfassende Sanierungsdienstleistungen, die darauf abzielen, den Wert und die Lebensdauer bestehender Bauten zu steigern. Dabei werden modernste Technologien und Materialien eingesetzt, um Energieeffizienz, Funktionalität und Ästhetik zu verbessern, während gleichzeitig der historische Charakter und die Strukturintegrität bewahrt wird." image={imgSanierung} />
-            <AltWhitecontent title="Architektur" text1="Es wird aufzukunftsweisende Konzepte gesetzt, um den Anforderungen moderner Bauvorhaben gerecht zu werden. Die Expertise erstreckt sich über modulare Bauweise, elementiertes Bauen und Plattformbauweise, mit denen  Flexibilität, Effizienz und Nachhaltigkeit in unsere Projekte integriert werden." image={imgArchitektur} />
+            <AltWhitecontent title="Architektur" text1="Es wird auf zukunftsweisende Konzepte gesetzt, um den Anforderungen moderner Bauvorhaben gerecht zu werden. Die Expertise erstreckt sich über modulare Bauweise, elementiertes Bauen und Plattformbauweise, mit denen  Flexibilität, Effizienz und Nachhaltigkeit in unsere Projekte integriert werden." image={imgArchitektur} />
             <Whitecontent title="Der Gründer und Geschäftsführer" text1="Architekt aus Profession, mit Erfahrungen im Projektmanagement auf der Auftraggeber und Auftragnehmerseite sowie im öffentlichen Dienst. Erfahrungen im Vertrieb von Wohnimmobilien. Lösungsorientiert und sachbezozen denkend. Fähig auch komplexe und schwierige Sachverhalte schnell zu erfassen, fachlich präzise zu beschreiben und vor Publikum zu präsentietren." />
             <Col xs={8} md={8} className="aboutcard  mb-2 mt-4">
                 <Aboutcard name="Holger Gurcke" cv1="Geschäftsführer PSA" avatar={avatar1} />
@@ -55,11 +62,11 @@ function About() {
                 in großen Projekten vorantreiben. Später arbeitete ich eng mit einem Modulhersteller zusammen, um
                 ausschließlich modular in Holz zu planen."
                 text6="Diese Erfahrungen führten zur Entwicklung des patentierten Holzmodul-Baukastensystems „Orthogon“. Nun, als
-                Geschäftsführer von „NOVIVU“, stelle ich das Patent gegen Lizenzgebühr zur Verfügung, um bundesweit
+                Geschäftsführer von PSA, stelle ich das Patent gegen Lizenzgebühr der in Gründung befindlichen NOVIVU zur Verfügung, um bundesweit
                 Projekte zu realisieren."
                 text7="Aktuell entwickle ich im Rahmen meines Planungsbüros mehrere Projekte auf Basis von „Orthogon“ und kläre
                 das Baurecht. Zudem erwäge ich den Aufbau einer eigenen Fertigung, um flexibler reagieren zu können."
-                text8="Derzeit suche ich Investoren, um „NOVIVU“ geschäftsfähig zu machen und die Pläne in die Realisierung zu
+                text8="Derzeit suche ich Investoren, um Novivu. geschäftsfähig zu machen und die Pläne in die Realisierung zu
                 bringen, wobei qualifiziertes Personal für die technische und kaufmännische Leitung bereits abrufbereit steht."
                 text9="Aufgestellt 03.05.2024"
                 text10="Architekt Holger Gurcke"
@@ -90,21 +97,8 @@ function About() {
 
             <Row className="home-font mt-5">
                 <Col></Col>
-                <Col xs={10} md={10} lg={3} className="text-center center-content button-erst">
-                    <p className="my-font-one">
-                        <a href="/novivu" className="a-whitebg" style={{ fontSize: "25px" }}> Über Novivu
-
-                            <img
-                                src={imgArrow}
-                                alt="Mirrored"
-                                style={{
-                                    height: "25px",
-                                    marginLeft: "10px",
-                                    transform: "scaleX(-1)"
-                                }}
-                            />
-                        </a>
-                    </p>
+                <Col xs={10} md={10} lg={3} className="text-center center-content ">
+                <MyButton caption="Weiter zur Projektentwicklung" link="/novivu" />
                 </Col>
                 <Col></Col>
             </Row>

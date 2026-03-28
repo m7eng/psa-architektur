@@ -37,6 +37,7 @@ import ImageboardResize from "./components/ImageboardResize";
 import Imagethumbnail from "./components/Imagethumbnail";
 import Imagemainthumbnail from "./components/Imagemainthumbnail";
 import Contact from "./Contact";
+import MyButton from "./components/MyButton";
 
 
 function Plattformbauweise() {
@@ -127,21 +128,9 @@ function Plattformbauweise() {
 
             <Row className="home-font mt-5">
                     <Col></Col>
-                    <Col xs={10} md={10} lg={3} className="text-center center-content button-erst">
-                        <p className="my-font-one">
-                            <a href="/elementiertebauweise" className="a-whitebg" style={{ fontSize: "25px" }}>Zur Elementierten Bauweise
-
-                                <img
-                                    src={imgArrow}
-                                    alt="Mirrored"
-                                    style={{
-                                        height: "25px",
-                                        marginLeft: "10px",
-                                        transform: "scaleX(-1)"
-                                    }}
-                                />
-                            </a>
-                        </p>
+                    <Col xs={10} md={10} lg={3} className="text-center center-content ">
+                        
+                        <MyButton caption="Zur Elementierten Bauweise" link="/elementiertebauweise" />
                     </Col>
                     <Col></Col>
                 </Row>

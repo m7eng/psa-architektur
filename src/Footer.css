@@ -1,16 +1,58 @@
-.small-font{
-    font-size: 10px;
+.footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+    background-color: rgb(38, 38, 42);
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
 }
 
-.footer-font-one {
+.footer-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 32px;
     font-family: "Oswald", sans-serif;
-    font-optical-sizing: auto;
     font-weight: 200;
-    font-style: normal;
-    font-variation-settings: "wdth" 100;
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.45);
 }
 
+.footer-links {
+    display: flex;
+    gap: 24px;
+}
 
-.footer-background {
-    background-color: rgb(20, 20, 20);
+.footer-links a,
+.footer-credit a {
+    color: rgba(255, 255, 255, 0.45);
+    text-decoration: none;
+    transition: color 0.15s ease;
+}
+
+.footer-links a:hover,
+.footer-credit a:hover {
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.footer-copy {
+    color: rgba(255, 255, 255, 0.3);
+}
+
+.footer-credit {
+    text-align: right;
+}
+
+@media only screen and (max-width: 600px) {
+    .footer-inner {
+        padding: 8px 16px;
+        gap: 12px;
+    }
+
+    .footer-copy {
+        display: none;
+    }
 }

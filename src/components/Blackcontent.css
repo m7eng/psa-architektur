@@ -1,6 +1,31 @@
-.blackcontent-background{
-background-color: rgba(0, 0, 0, 0.856);
-backdrop-filter: blur(6px);
-color: rgb(236, 236, 236);
-padding-top: 110px;
+.blackcontent-background {
+    background-color: rgb(38, 38, 42);
+    color: rgb(220, 220, 220);
+    padding-top: calc(60px + 56px);
+    padding-bottom: 56px;
+}
+
+.blackcontent-background h3 {
+    font-family: "Oswald", sans-serif;
+    font-weight: 300;
+    font-size: 22px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: rgb(255, 255, 255);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 14px;
+    margin-bottom: 24px;
+}
+
+.blackcontent-background p {
+    font-family: "heebolight", sans-serif;
+    font-size: 15px;
+    line-height: 1.8;
+    color: rgba(220, 220, 220, 0.8);
+    margin-bottom: 16px;
+}
+
+.blackcontent-background img {
+    filter: saturate(0.55);
+    margin-top: 32px;
 }
