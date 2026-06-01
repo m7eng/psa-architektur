@@ -238,6 +238,7 @@
   font-size: 0.85rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
+  padding: 0.5rem 0.85rem !important;
 }
 
 .nav-dropdown-custom .dropdown-toggle:hover,

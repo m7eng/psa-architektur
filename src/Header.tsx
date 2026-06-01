@@ -91,11 +91,15 @@ function Header() {
               <NavDropdown.Item href="/modularebauweise" onClick={closeNavbar}>
                 Modulare Bauweise
               </NavDropdown.Item>
-              <NavDropdown.Divider />
-              <NavDropdown.Item href="/moebel" onClick={closeNavbar}>
-                Möbel
-              </NavDropdown.Item>
             </NavDropdown>
+
+            <Nav.Link
+              href="/moebel"
+              className="nav-item-custom"
+              onClick={closeNavbar}
+            >
+              Möbel
+            </Nav.Link>
 
             <NavDropdown
               title="Sonstiges"

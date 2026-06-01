@@ -1,7 +1,7 @@
 import { Container } from "react-bootstrap";
 import "./Home.css";
 import Header from "./Header";
-import imgArch2 from "./assets/psacontent/blog4.jpg";
+import imgArch2 from "./assets/psacontent/blog1/Unbenannt6.jpeg";
 import imgMoebel from "./assets/psacontent/moebel/moebel4.jpg";
 import imgPentagon from "./assets/psacontent/pentagonhouse/pentagon1.jpeg";
 import Footer from "./Footer";
@@ -42,7 +42,7 @@ function Home() {
                         <div className="col-12 col-md-6 col-lg-4 mb-4">
                             <a href="/blog/1" className="blog-card-link h-100">
                                 <div className="blog-card h-100">
-                                    <img src={imgArch2} alt="Projektentwicklung" className="blog-card-img" />
+                                    <img src={imgArch2} alt="Projektentwicklung" className="blog-card-img" style={{ objectPosition: 'center 70%' }} />
                                     <div className="blog-card-body">
                                         <span className="blog-card-date">16. März 2026</span>
                                         <h3 className="blog-card-title">Neue Wohneinheiten in nachhaltiger Bauweise</h3>

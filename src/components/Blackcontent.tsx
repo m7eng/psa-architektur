@@ -6,7 +6,7 @@ function Blackcontent(props: any) {
         <Row style={{ maxWidth: "100%" }} className="center-content">
             <Row className="home-font blackcontent-background">
                 <Col></Col>
-                <Col xs={10} md={8} className="text-justify">
+                <Col xs={10} md={8} lg={6} xl={5} className="blackcontent-col">
                     <h3>{props.title}</h3>
                     {props.text1 && <p>{props.text1}</p>}
                     {props.text2 && <p>{props.text2}</p>}

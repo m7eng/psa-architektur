@@ -6,7 +6,7 @@ function Whitecontent(props: any) {
         <Row className="mt-0 center-content whitecontent-bg content-width">
             <Row className="home-font">
                 <Col></Col>
-                <Col xs={10} md={8} className="text-justify">
+                <Col xs={10} md={8} lg={6} xl={5}>
                     <h3>{props.title}</h3>
                     {props.text1 && <p>{props.text1}</p>}
                     {props.text2 && <p>{props.text2}</p>}

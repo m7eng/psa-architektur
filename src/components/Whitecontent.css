@@ -1,7 +1,7 @@
 .whitecontent-bg {
-    background-color: rgb(248, 248, 248);
-    padding-top: 56px;
-    padding-bottom: 56px;
+    background-color: rgb(248, 248, 246);
+    padding-top: 72px;
+    padding-bottom: 72px;
     margin-top: 0;
     margin-bottom: 0;
 }
@@ -9,36 +9,36 @@
 .whitecontent-bg h3 {
     font-family: "Oswald", sans-serif;
     font-weight: 300;
-    font-size: 22px;
-    letter-spacing: 0.12em;
+    font-size: 28px;
+    letter-spacing: 0.08em;
     text-transform: uppercase;
     color: rgb(20, 20, 20);
-    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
-    padding-bottom: 14px;
-    margin-bottom: 24px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+    padding-bottom: 16px;
+    margin-bottom: 32px;
 }
 
 .whitecontent-bg p {
     font-family: "heebolight", sans-serif;
-    font-size: 15px;
-    line-height: 1.8;
-    color: rgb(60, 60, 60);
-    margin-bottom: 16px;
+    font-size: 17px;
+    line-height: 1.9;
+    color: rgb(55, 55, 55);
+    margin-bottom: 18px;
 }
 
 .whitecontent-bg img {
     filter: saturate(0.55);
-    margin-top: 32px;
+    margin-top: 40px;
 }
 
-@media (min-width: 576px) {
+@media (min-width: 992px) {
     .content-width {
         max-width: 100%;
     }
 }
 
-@media (min-width: 992px) {
+@media (min-width: 1200px) {
     .content-width {
-        max-width: 75%;
+        max-width: 100%;
     }
 }

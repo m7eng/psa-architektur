@@ -8,6 +8,7 @@ import MyButton from "./components/MyButton";
 import "./Moebel.css";
 
 import videotisch from "./assets/psacontent/moebel/videotisch.mp4";
+import tischGif from "./assets/psacontent/moebel/ezgif.com-animated-gif-maker.gif";
 import moebel1 from "./assets/psacontent/moebel/moebel1.jpg";
 import moebel2 from "./assets/psacontent/moebel/moebel2.jpg";
 import moebel3 from "./assets/psacontent/moebel/moebel3.jpg";
@@ -39,10 +40,10 @@ import table25 from "./assets/psacontent/tableimages/table_25.jpeg";
 
 const moebelImages = [
     moebel1, moebel2, moebel3, moebel4,
-    table2, table3, table4, table5, table6, table7,
-    table8, table9, table10, table11, table12, table13,
-    table14, table15, table16, table17, table18, table19,
-    table20, table21, table22, table23, table24, table25,
+    table2, table4, table5,
+    table10,  table13,
+    table14,  table18, table19,
+    table20, table22, table23, table24, table25
 ];
 
 function Moebel() {
@@ -73,7 +74,10 @@ function Moebel() {
                 text5="Das stabile Untergestell aus schwarz beschichtetem Stahlblech ermöglicht eine stufenlose elektrische Höhenverstellung für ergonomisches Arbeiten im Sitzen und Stehen."
             />
 
-            <div className="moebel-section-label">Impressionen</div>
+
+            <div className="moebel-gif-section">
+                <img src={tischGif} className="moebel-gif" alt="Schreibtisch Animation" />
+            </div>
 
             <Gallery images={moebelImages} />
 
