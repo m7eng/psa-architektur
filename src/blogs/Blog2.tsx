@@ -16,13 +16,13 @@ function Blog2() {
         <>
             <Header />
             <SEO
-                title="Pentagon House – Entwurf"
+                title="Pentagon Villa – Entwurf"
                 description="Ein realisiertes Wohnhaus mit pentagonaler Grundrissgeometrie. PSA Architektur setzt konsequent auf unkonventionelle Raumstrukturen und individuelle Wohnqualität."
                 canonical="/blog/2"
             />
 
             <Blackcontent
-                title="Pentagon House"
+                title="Pentagon Villa"
                 text1="24. März 2026 · Projekt"
                 text2="Ein realisiertes Wohnhaus mit pentagonaler Grundrissgeometrie — ein Projekt, das konsequent unkonventionelle Raumstrukturen umsetzt und neue Wohnqualitäten schafft."
                 text3="Die besondere Geometrie des Grundrisses erzeugt Räume mit individuellem Charakter und einer Raumwirkung, die mit rechteckigen Grundrissen nicht erreichbar wäre."

@@ -23,6 +23,7 @@ ReactGA.initialize("G-9XN092X84F");
 import WerteSchaffen from './Werteschaffen'
 import Blog1 from './blogs/Blog1'
 import Blog2 from './blogs/Blog2'
+import Blog3 from './blogs/Blog3'
 import Moebel from './Moebel'
 
 /* Siehe CHATGPT https://chatgpt.com/share/67211d46-7604-8012-96e2-000699db6bdc  */
@@ -58,6 +59,7 @@ function App() {
           <Route path="/moebel" element={<Moebel />} />
           <Route path="/blog/1" element={<Blog1 />} />
           <Route path="/blog/2" element={<Blog2 />} />
+          <Route path="/blog/3" element={<Blog3 />} />
 
 
         </Routes>

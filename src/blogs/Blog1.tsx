@@ -8,8 +8,6 @@ import "./Blog1.css";
 
 import blog1 from "../assets/psacontent/blog1/blog1.jpg";
 import blog2 from "../assets/psacontent/blog1/blog2.jpg";
-import blog3 from "../assets/psacontent/blog1/blog3.jpg";
-import blog4 from "../assets/psacontent/blog1/blog4.jpg";
 import unbenannt from "../assets/psacontent/blog1/Unbenannt.jpeg";
 import unbenannt2 from "../assets/psacontent/blog1/Unbenannt2.jpeg";
 import unbenannt3 from "../assets/psacontent/blog1/Unbenannt3.jpeg";
@@ -17,7 +15,7 @@ import unbenannt4 from "../assets/psacontent/blog1/Unbenannt4.jpeg";
 import unbenannt5 from "../assets/psacontent/blog1/Unbenannt5.jpeg";
 import unbenannt6 from "../assets/psacontent/blog1/Unbenannt6.jpeg";
 
-const images = [blog1, blog2, blog3, blog4, unbenannt, unbenannt2, unbenannt3, unbenannt4, unbenannt5, unbenannt6];
+const images = [blog1, blog2, unbenannt, unbenannt2, unbenannt3, unbenannt4, unbenannt5, unbenannt6];
 
 function Blog1() {
     return (

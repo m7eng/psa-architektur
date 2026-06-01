@@ -4,6 +4,7 @@ import Header from "./Header";
 import imgArch2 from "./assets/psacontent/blog1/Unbenannt6.jpeg";
 import imgMoebel from "./assets/psacontent/moebel/moebel4.jpg";
 import imgPentagon from "./assets/psacontent/pentagonhouse/pentagon1.jpeg";
+import imgHeiderhof from "./assets/psacontent/blog3/Unbenannt.jpeg";
 import Footer from "./Footer";
 import Blackcontentcenter from "./components/BlackcontentCenter";
 import SEO from "./components/SEO";
@@ -25,12 +26,27 @@ function Home() {
                     <h2 className="blog-section-title">Aktuelles</h2>
                     <div className="row mt-4 align-items-stretch">
                         <div className="col-12 col-md-6 col-lg-4 mb-4">
+                            <a href="/blog/3" className="blog-card-link h-100">
+                                <div className="blog-card h-100">
+                                    <img src={imgHeiderhof} alt="Sanierungsobjekt Bonn, Heiderhof" className="blog-card-img" />
+                                    <div className="blog-card-body">
+                                        <span className="blog-card-date">1. Juni 2026 · Sanierung</span>
+                                        <h3 className="blog-card-title">Neues Sanierungsobjekt: Bonn, Heiderhof</h3>
+                                        <p className="blog-card-text">
+                                            PSA Architektur übernimmt ein neues Sanierungsobjekt in Bonn, Heiderhof.
+                                        </p>
+                                        <span className="blog-card-read-more">Weiterlesen →</span>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div className="col-12 col-md-6 col-lg-4 mb-4">
                             <a href="/blog/2" className="blog-card-link h-100">
                                 <div className="blog-card h-100">
-                                    <img src={imgPentagon} alt="Pentagon House" className="blog-card-img" />
+                                    <img src={imgPentagon} alt="Pentagon Villa" className="blog-card-img" />
                                     <div className="blog-card-body">
                                         <span className="blog-card-date">24. März 2026 · Projekt</span>
-                                        <h3 className="blog-card-title">Pentagon House</h3>
+                                        <h3 className="blog-card-title">Pentagon Villa</h3>
                                         <p className="blog-card-text">
                                             Realisiertes Wohnhaus mit pentagonaler Grundrissgeometrie — unkonventionelle Raumstrukturen und individuelle Wohnqualität.
                                         </p>
